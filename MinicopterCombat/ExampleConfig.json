@@ -1,0 +1,595 @@
+{
+  "WeaponSettings": {
+    "Disarm": {
+      "PrimaryWeapon": null,
+      "SecondaryWeapon": null,
+      "DisplayShortName": "DISARM",
+      "DisplayFullName": "DISARMED",
+      "WeaponPermission": null,
+      "FlareShortName": "flare",
+      "HudConfiguration": 0,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    },
+    "A10": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "ammo.rifle",
+        "AmmoPrefabPath": "assets/prefabs/npc/autoturret/sentrybullet.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/gun_fire_small.prefab",
+        "ProjectileType": 1,
+        "WeaponSpeed": 200.0,
+        "FireRate": 0.1,
+        "MinBlastRadius": 0.0,
+        "MaxBlastRadius": 0.0,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 0,
+        "BarrelConfiguration": 5,
+        "DamageTypes": [
+          {
+            "type": 9,
+            "amount": 25.0
+          },
+          {
+            "type": 16,
+            "amount": 20.0
+          }
+        ]
+      },
+      "SecondaryWeapon": {
+        "AmmoTypeShortName": "ammo.rocket.hv",
+        "AmmoPrefabPath": "assets/prefabs/ammo/rocket/rocket_hv.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/rocket_fire.prefab",
+        "ProjectileType": 0,
+        "WeaponSpeed": 150.0,
+        "FireRate": 0.15,
+        "MinBlastRadius": 1.0,
+        "MaxBlastRadius": 3.8,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 1.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 4,
+        "BarrelConfiguration": 1,
+        "DamageTypes": [
+          {
+            "type": 11,
+            "amount": 75.0
+          },
+          {
+            "type": 16,
+            "amount": 275.0
+          }
+        ]
+      },
+      "DisplayShortName": "A10",
+      "DisplayFullName": "A10",
+      "WeaponPermission": "MinicopterCombat.A10",
+      "FlareShortName": "flare",
+      "HudConfiguration": 1,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    },
+    "Gunship": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "ammo.rocket.hv",
+        "AmmoPrefabPath": "assets/prefabs/ammo/rocket/rocket_hv.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/rocket_fire.prefab",
+        "ProjectileType": 0,
+        "WeaponSpeed": 150.0,
+        "FireRate": 0.15,
+        "MinBlastRadius": 1.0,
+        "MaxBlastRadius": 3.8,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 1.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 10,
+        "BarrelConfiguration": 4,
+        "DamageTypes": [
+          {
+            "type": 11,
+            "amount": 75.0
+          },
+          {
+            "type": 16,
+            "amount": 275.0
+          }
+        ]
+      },
+      "SecondaryWeapon": {
+        "AmmoTypeShortName": "ammo.rocket.hv",
+        "AmmoPrefabPath": "assets/prefabs/ammo/rocket/rocket_hv.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/rocket_fire.prefab",
+        "ProjectileType": 0,
+        "WeaponSpeed": 150.0,
+        "FireRate": 0.15,
+        "MinBlastRadius": 1.0,
+        "MaxBlastRadius": 3.8,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 1.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 10,
+        "BarrelConfiguration": 1,
+        "DamageTypes": [
+          {
+            "type": 11,
+            "amount": 75.0
+          },
+          {
+            "type": 16,
+            "amount": 275.0
+          }
+        ]
+      },
+      "DisplayShortName": "GSP",
+      "DisplayFullName": "Gun Ship",
+      "WeaponPermission": "MinicopterCombat.GSP",
+      "FlareShortName": "flare",
+      "HudConfiguration": 1,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": false
+    },
+    "HeatSeekingRocket": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "ammo.rocket.sam",
+        "AmmoPrefabPath": "assets/prefabs/ammo/rocket/rocket_hv.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/rocket_fire.prefab",
+        "ProjectileType": 2,
+        "WeaponSpeed": 150.0,
+        "FireRate": 0.15,
+        "MinBlastRadius": 1.0,
+        "MaxBlastRadius": 3.8,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 1.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": false,
+        "ShotsBeforeCoolDown": 2,
+        "BarrelConfiguration": 1,
+        "DamageTypes": [
+          {
+            "type": 11,
+            "amount": 75.0
+          },
+          {
+            "type": 16,
+            "amount": 275.0
+          }
+        ]
+      },
+      "SecondaryWeapon": {
+        "AmmoTypeShortName": null,
+        "AmmoPrefabPath": null,
+        "MuzzleEffect": "",
+        "ProjectileType": 3,
+        "WeaponSpeed": 0.0,
+        "FireRate": 0.0,
+        "MinBlastRadius": 0.0,
+        "MaxBlastRadius": 0.0,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 5.0,
+        "TargetLocker: Time Required Before Locking Target": 0.5,
+        "RequiresAmmo": false,
+        "ClearAATargetOnFire": false,
+        "ShotsBeforeCoolDown": 0,
+        "BarrelConfiguration": 3,
+        "DamageTypes": []
+      },
+      "DisplayShortName": "HSR",
+      "DisplayFullName": "Heat Seeking Rocket",
+      "WeaponPermission": "MinicopterCombat.HSR",
+      "FlareShortName": "flare",
+      "HudConfiguration": 1,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    },
+    "FlakCannons": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "ammo.rifle.explosive",
+        "AmmoPrefabPath": "assets/prefabs/npc/m2bradley/maincannonshell.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/gun_fire.prefab",
+        "ProjectileType": 0,
+        "WeaponSpeed": 150.0,
+        "FireRate": 0.15,
+        "MinBlastRadius": 2.0,
+        "MaxBlastRadius": 8.0,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+        "Min Detonation Time for Timed Explosives": 0.4,
+        "Max Detonation Time for Timed Explosives": 0.9,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 0,
+        "BarrelConfiguration": 0,
+        "DamageTypes": [
+          {
+            "type": 11,
+            "amount": 40.0
+          },
+          {
+            "type": 16,
+            "amount": 5.0
+          }
+        ]
+      },
+      "SecondaryWeapon": null,
+      "DisplayShortName": "FKC",
+      "DisplayFullName": "Flak Cannon",
+      "WeaponPermission": "MinicopterCombat.FKC",
+      "FlareShortName": "flare",
+      "HudConfiguration": 1,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    },
+    "Rockets": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "ammo.rocket.basic",
+        "AmmoPrefabPath": "assets/prefabs/ammo/rocket/rocket_basic.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/rocket_fire.prefab",
+        "ProjectileType": 0,
+        "WeaponSpeed": 150.0,
+        "FireRate": 0.15,
+        "MinBlastRadius": 1.0,
+        "MaxBlastRadius": 3.8,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 0,
+        "BarrelConfiguration": 1,
+        "DamageTypes": [
+          {
+            "type": 11,
+            "amount": 75.0
+          },
+          {
+            "type": 16,
+            "amount": 275.0
+          }
+        ]
+      },
+      "SecondaryWeapon": null,
+      "DisplayShortName": "RKT",
+      "DisplayFullName": "Rockets",
+      "WeaponPermission": "MinicopterCombat.RKT",
+      "FlareShortName": "flare",
+      "HudConfiguration": 1,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    },
+    "Napalm": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "ammo.rocket.fire",
+        "AmmoPrefabPath": "assets/prefabs/ammo/rocket/rocket_fire.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/rocket_fire.prefab",
+        "ProjectileType": 0,
+        "WeaponSpeed": 150.0,
+        "FireRate": 0.15,
+        "MinBlastRadius": 5.0,
+        "MaxBlastRadius": 5.0,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 0,
+        "BarrelConfiguration": 1,
+        "DamageTypes": [
+          {
+            "type": 5,
+            "amount": 25.0
+          }
+        ]
+      },
+      "SecondaryWeapon": null,
+      "DisplayShortName": "NP",
+      "DisplayFullName": "Napalm",
+      "WeaponPermission": "MinicopterCombat.NP",
+      "FlareShortName": "flare",
+      "HudConfiguration": 1,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    },
+    "HVRocket": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "ammo.rocket.hv",
+        "AmmoPrefabPath": "assets/prefabs/ammo/rocket/rocket_hv.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/rocket_fire.prefab",
+        "ProjectileType": 0,
+        "WeaponSpeed": 150.0,
+        "FireRate": 0.15,
+        "MinBlastRadius": 0.0,
+        "MaxBlastRadius": 3.0,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 0,
+        "BarrelConfiguration": 1,
+        "DamageTypes": [
+          {
+            "type": 11,
+            "amount": 75.0
+          },
+          {
+            "type": 16,
+            "amount": 68.75
+          }
+        ]
+      },
+      "SecondaryWeapon": null,
+      "DisplayShortName": "HVR",
+      "DisplayFullName": "High Velocity Rocket",
+      "WeaponPermission": "MinicopterCombat.HVR",
+      "FlareShortName": "flare",
+      "HudConfiguration": 1,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    },
+    "C4": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "explosive.timed",
+        "AmmoPrefabPath": "assets/prefabs/tools/c4/explosive.timed.deployed.prefab",
+        "MuzzleEffect": "",
+        "ProjectileType": 0,
+        "WeaponSpeed": 0.0,
+        "FireRate": 0.5,
+        "MinBlastRadius": 0.0,
+        "MaxBlastRadius": 4.0,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 0,
+        "BarrelConfiguration": 2,
+        "DamageTypes": [
+          {
+            "type": 16,
+            "amount": 550.0
+          }
+        ]
+      },
+      "SecondaryWeapon": null,
+      "DisplayShortName": "C4",
+      "DisplayFullName": "C4",
+      "WeaponPermission": "MinicopterCombat.C4",
+      "FlareShortName": "flare",
+      "HudConfiguration": 2,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    },
+    "Bomb": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "ammo.rocket.basic",
+        "AmmoPrefabPath": "assets/prefabs/ammo/rocket/rocket_basic.prefab",
+        "MuzzleEffect": "",
+        "ProjectileType": 0,
+        "WeaponSpeed": 0.0,
+        "FireRate": 0.5,
+        "MinBlastRadius": 1.0,
+        "MaxBlastRadius": 3.8,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 0,
+        "BarrelConfiguration": 2,
+        "DamageTypes": [
+          {
+            "type": 0,
+            "amount": 75.0
+          },
+          {
+            "type": 16,
+            "amount": 275.0
+          }
+        ]
+      },
+      "SecondaryWeapon": null,
+      "DisplayShortName": "BMB",
+      "DisplayFullName": "Bombs",
+      "WeaponPermission": "MinicopterCombat.BMB",
+      "FlareShortName": "flare",
+      "HudConfiguration": 2,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    },
+    "MachineGuns": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "ammo.rifle",
+        "AmmoPrefabPath": "assets/prefabs/npc/autoturret/sentrybullet.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/gun_fire.prefab",
+        "ProjectileType": 1,
+        "WeaponSpeed": 200.0,
+        "FireRate": 0.05,
+        "MinBlastRadius": 0.0,
+        "MaxBlastRadius": 0.0,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 0,
+        "BarrelConfiguration": 0,
+        "DamageTypes": [
+          {
+            "type": 9,
+            "amount": 25.0
+          }
+        ]
+      },
+      "SecondaryWeapon": null,
+      "DisplayShortName": "MG",
+      "DisplayFullName": "Machine Guns",
+      "WeaponPermission": "MinicopterCombat.M249",
+      "FlareShortName": "flare",
+      "HudConfiguration": 1,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    },
+    "HeavyExplosiveRounds": {
+      "PrimaryWeapon": {
+        "AmmoTypeShortName": "ammo.rifle.explosive",
+        "AmmoPrefabPath": "assets/prefabs/npc/m2bradley/maincannonshell.prefab",
+        "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/gun_fire.prefab",
+        "ProjectileType": 0,
+        "WeaponSpeed": 150.0,
+        "FireRate": 0.15,
+        "MinBlastRadius": 2.0,
+        "MaxBlastRadius": 5.0,
+        "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+        "Min Detonation Time for Timed Explosives": 0.0,
+        "Max Detonation Time for Timed Explosives": 0.0,
+        "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+        "TargetLocker: Time Before Losing the Lock": 0.0,
+        "TargetLocker: Time Required Before Locking Target": 0.0,
+        "RequiresAmmo": true,
+        "ClearAATargetOnFire": true,
+        "ShotsBeforeCoolDown": 0,
+        "BarrelConfiguration": 0,
+        "DamageTypes": [
+          {
+            "type": 11,
+            "amount": 40.0
+          },
+          {
+            "type": 16,
+            "amount": 5.0
+          }
+        ]
+      },
+      "SecondaryWeapon": null,
+      "DisplayShortName": "HER",
+      "DisplayFullName": "Heavy Explosive Rounds",
+      "WeaponPermission": "MinicopterCombat.HER",
+      "FlareShortName": "flare",
+      "HudConfiguration": 1,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    }
+  },
+  "DebounceTimeSeconds": 4.0,
+  "DisplayOutOfAmmoMessage": true,
+  "DisplaySelectedWeaponMessage": true,
+  "UnlimitedAmmo": true,
+  "DisablePermissionCheck": true,
+  "FlareFiredSfx": "assets/prefabs/deployable/research table/effects/research-table-deploy.prefab",
+  "SwitchWeaponSfx": "assets/prefabs/deployable/dropbox/effects/submit_items.prefab",
+  "AlarmSfx": "assets/prefabs/locks/keypad/effects/lock.code.unlock.prefab",
+  "CounterMeasureDespawnTime": 5.0,
+  "WeaponSwitchDelay": 0.0,
+  "FirePrimaryButton": 1024,
+  "FireSecondaryButton": 2048,
+  "SwitchWeaponButton": 134217728,
+  "FireFlareButton": 256
+}

@@ -1,0 +1,34 @@
+{
+  "WeaponSettings": {
+    "Disarm": {
+      "PrimaryWeapon": null,
+      "SecondaryWeapon": null,
+      "DisplayShortName": "DISARM",
+      "DisplayFullName": "DISARMED",
+      "WeaponPermission": null,
+      "FlareShortName": "flare",
+      "HudConfiguration": 0,
+      "FlareFireRate": 1.0,
+      "FlareCooldownDecay": 3.0,
+      "FlaresBeforeCooldown": 6,
+      "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+      "UnlimitedFlares": false,
+      "FlaresEnabled": true,
+      "Enabled": true
+    }
+  },
+  "DebounceTimeSeconds": 4.0,
+  "DisplayOutOfAmmoMessage": true,
+  "DisplaySelectedWeaponMessage": true,
+  "UnlimitedAmmo": true,
+  "DisablePermissionCheck": true,
+  "FlareFiredSfx": "assets/prefabs/deployable/research table/effects/research-table-deploy.prefab",
+  "SwitchWeaponSfx": "assets/prefabs/deployable/dropbox/effects/submit_items.prefab",
+  "AlarmSfx": "assets/prefabs/locks/keypad/effects/lock.code.unlock.prefab",
+  "CounterMeasureDespawnTime": 5.0,
+  "WeaponSwitchDelay": 0.0,
+  "FirePrimaryButton": 1024,
+  "FireSecondaryButton": 2048,
+  "SwitchWeaponButton": 134217728,
+  "FireFlareButton": 256
+}

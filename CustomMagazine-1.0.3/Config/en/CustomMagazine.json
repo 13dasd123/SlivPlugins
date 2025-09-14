@@ -1,0 +1,50 @@
+{
+  "List of custom magazines": [
+    {
+      "Name": "Extended Magazine +50%",
+      "SkinID": 2817854052,
+      "Ammo Multiplier": 1.5,
+      "Settings spawn in crates": [
+        {
+          "Prefab": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+          "Chance probability [0.0-100.0]": 25.0
+        }
+      ]
+    },
+    {
+      "Name": "Extended Magazine +75%",
+      "SkinID": 2817854377,
+      "Ammo Multiplier": 1.75,
+      "Settings spawn in crates": [
+        {
+          "Prefab": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+          "Chance probability [0.0-100.0]": 25.0
+        }
+      ]
+    },
+    {
+      "Name": "Extended Magazine +100%",
+      "SkinID": 2817854677,
+      "Ammo Multiplier": 2.0,
+      "Settings spawn in crates": [
+        {
+          "Prefab": "assets/prefabs/misc/supply drop/supply_drop.prefab",
+          "Chance probability [0.0-100.0]": 25.0
+        },
+        {
+          "Prefab": "assets/prefabs/deployable/chinooklockedcrate/codelockedhackablecrate_oilrig.prefab",
+          "Chance probability [0.0-100.0]": 25.0
+        },
+        {
+          "Prefab": "assets/prefabs/deployable/chinooklockedcrate/codelockedhackablecrate.prefab",
+          "Chance probability [0.0-100.0]": 25.0
+        }
+      ]
+    }
+  ],
+  "Configuration version": {
+    "Major": 1,
+    "Minor": 0,
+    "Patch": 3
+  }
+}

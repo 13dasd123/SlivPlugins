@@ -1,0 +1,1 @@
+These configs are meant to be used only in case you using WelcomePanel or higher

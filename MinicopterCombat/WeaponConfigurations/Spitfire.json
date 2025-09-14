@@ -1,0 +1,72 @@
+{
+    "Spitfire": {
+        "PrimaryWeapon": {
+            "AmmoTypeShortName": "ammo.rifle",
+            "AmmoPrefabPath": "assets/prefabs/npc/autoturret/sentrybullet.prefab",
+            "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/gun_fire.prefab",
+            "ProjectileType": 1,
+            "WeaponSpeed": 200.0,
+            "FireRate": 0.05,
+            "MinBlastRadius": 0.0,
+            "MaxBlastRadius": 0.0,
+            "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+            "Min Detonation Time for Timed Explosives": 0.0,
+            "Max Detonation Time for Timed Explosives": 0.0,
+            "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+            "TargetLocker: Time Before Losing the Lock": 0.0,
+            "TargetLocker: Time Required Before Locking Target": 0.0,
+            "RequiresAmmo": true,
+            "ClearAATargetOnFire": true,
+            "ShotsBeforeCoolDown": 0,
+            "BarrelConfiguration": 0,
+            "DamageTypes": [
+                {
+                    "type": 9,
+                    "amount": 25.0
+                }
+            ]
+        },
+        "SecondaryWeapon": {
+            "AmmoTypeShortName": "ammo.rocket.basic",
+            "AmmoPrefabPath": "assets/prefabs/ammo/rocket/rocket_basic.prefab",
+            "MuzzleEffect": "",
+            "ProjectileType": 0,
+            "WeaponSpeed": 0.0,
+            "FireRate": 0.5,
+            "MinBlastRadius": 1.0,
+            "MaxBlastRadius": 3.8,
+            "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 3.0,
+            "Min Detonation Time for Timed Explosives": 0.0,
+            "Max Detonation Time for Timed Explosives": 0.0,
+            "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+            "TargetLocker: Time Before Losing the Lock": 0.0,
+            "TargetLocker: Time Required Before Locking Target": 0.0,
+            "RequiresAmmo": true,
+            "ClearAATargetOnFire": true,
+            "ShotsBeforeCoolDown": 2,
+            "BarrelConfiguration": 2,
+            "DamageTypes": [
+                {
+                    "type": 11,
+                    "amount": 75.0
+                },
+                {
+                    "type": 16,
+                    "amount": 275.0
+                }
+            ]
+        },
+        "DisplayShortName": "SF",
+        "DisplayFullName": "Spitfire",
+        "WeaponPermission": "MinicopterCombat.Spitfire",
+        "FlareShortName": "flare",
+        "HudConfiguration": 1,
+        "FlareFireRate": 1.0,
+        "FlareCooldownDecay": 3.0,
+        "FlaresBeforeCooldown": 6,
+        "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+        "UnlimitedFlares": false,
+        "FlaresEnabled": true,
+        "Enabled": true
+    }
+}

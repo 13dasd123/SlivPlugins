@@ -1,0 +1,8 @@
+If you wish to use the package converter on your current installation then simply copy from your server...
+Если вы хотите использовать конвертер пакетов в вашей текущей установке, просто скопируйте из вашего сервера...
+
+oxide/config/RaidableBases.json
+oxide/data/RaidableBases/
+
+...into a folder named 'RaidableBases' on your computer.
+...в папку под названием 'RaidableBases' на вашем компьютере.

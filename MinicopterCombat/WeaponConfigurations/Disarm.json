@@ -1,0 +1,18 @@
+{
+  "Disarm": {
+    "PrimaryWeapon": null,
+    "SecondaryWeapon": null,
+    "DisplayShortName": "DISARM",
+    "DisplayFullName": "DISARMED",
+    "WeaponPermission": null,
+    "FlareShortName": "flare",
+    "HudConfiguration": 0,
+    "FlareFireRate": 1.0,
+    "FlareCooldownDecay": 3.0,
+    "FlaresBeforeCooldown": 6,
+    "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+    "UnlimitedFlares": false,
+    "FlaresEnabled": true,
+    "Enabled": true
+  }
+}

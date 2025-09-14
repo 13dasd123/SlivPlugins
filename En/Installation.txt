@@ -1,0 +1,7 @@
+Instructions for installing MonumentOwner plugin:
+
+1) Install the MM_Data folder from the download into your server folder /oxide/data/
+
+2) Install the MonumentOwner.cs plugin from the download into the folder /oxide/plugins/
+
+Wonderful! You can use it!

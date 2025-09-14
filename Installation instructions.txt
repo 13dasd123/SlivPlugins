@@ -1,0 +1,13 @@
+This plugin requires the A* Pathfinding extension
+Instructions:
+
+# Stop your server (run server.save in the console a few times to save the map data)
+
+# In the included Extension folder copy Oxide.Ext.AStar.dll into "/RustDedicated_Data/Managed" Via FTP
+
+NOTE: If you have a hosted server you may not have access to this directory so you will need to contact them and have them do it by sending over the file, however it may be already availble in their mod/plugins sections so please 
+check if it is
+
+# Copy the NPCTaxi.cs into your oxide plugins folder
+
+# Restart your server

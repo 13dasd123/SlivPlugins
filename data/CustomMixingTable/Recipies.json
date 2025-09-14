@@ -1,0 +1,450 @@
+{
+  "gunpowder": {
+    "Name": "Gun Powder",
+    "Image": "https://static.wikia.nocookie.net/play-rust/images/1/17/Gun_Powder_icon.png/revision/latest/scale-to-width-down/256?cb=20151106060731",
+    "SkinID": 0,
+    "Description": "<b><size=10>Made from Sulfur and Charcoal, a key ingredient of anything that goes bang!</size></b>",
+    "Stats": "<size=10><b>(Non-Consumable)</b></size>",
+    "Ingredients": {
+      "sulfur": 2,
+      "charcoal": 2
+    }
+  },
+  "antiradpills": {
+    "Name": "Marijuana Med Pills",
+    "Image": "https://rustplugins.net/products/consumables/hpPills.png",
+    "SkinID": 2623757757,
+    "Description": "<b><size=10>Not so efficient but can help you with the drug addiction if used on time.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#ff872e>-15</color></b> \nHealing <b><color=#91b94a>+15</color></b> \nBleeding <b><color=#91b94a>-15</color></b> \nPoison <b><color=#91b94a>-15</color></b> \nRadiation <b><color=#91b94a>-15</color></b> \nDirty <b><color=#91b94a>-15</color></b></size></b>",
+    "Ingredients": {
+      "charcoal": 25,
+      "seed.hemp": 5,
+      "antiradpills": 1
+    }
+  },
+  "syringe.medical": {
+    "Name": "Marijuana Med Syringe",
+    "Image": "https://i.imgur.com/q8ErA8S.png",
+    "SkinID": 2787835192,
+    "Description": "<b><size=10>Instantly reduces the drug addiction and recover your mental state.</size></b>",
+    "Stats": "<b><size=10>Instant Health <b><color=#91b94a>+15</color></b> \nHealing <b><color=#91b94a>+20</color></b> \nPoison <b><color=#91b94a>-5</color></b> \nRadiation <b><color=#91b94a>-10</color></b> \nDirty <b><color=#91b94a>-50</color></b></size></b>",
+    "Ingredients": {
+      "charcoal": 50,
+      "seed.hemp": 15,
+      "syringe.medical": 1
+    }
+  },
+  "antiradpills{1}": {
+    "Name": "Methamphetamine",
+    "Image": "https://rustplugins.net/products/consumables/meth.png",
+    "SkinID": 2561876619,
+    "Description": "<b><size=10>Jesse - It may be blue, but it's the bomb.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#ff872e>-55</color></b> / Calories <b><color=#ff872e>-55</color></b> \nInstant Health <b><color=#91b94a>+30</color></b> \nHealing <b><color=#91b94a>+30</color></b> \nBleeding <b><color=#ff872e>+35</color></b> \nRadiation <b><color=#ff872e>+30</color></b> \nMax Health <b><color=#91b94a>+35.0</color></b> <b>15m</b> \nDirty <b><color=#ff872e>+35</color></b></size></b>",
+    "Ingredients": {
+      "2786379375": 3,
+	  "2786547197": 3,
+      "2786378158": 3
+    }
+  },
+  "radiationresisttea{1}": {
+    "Name": "Hemp Oil",
+    "Image": "https://i.imgur.com/mcxLqAz.png",
+    "SkinID": 2625763424,
+    "Description": "<b><size=10>Made from hemp, a cannabis plant but containing little to no (THC), the chemical that gets people high. Instead contains (CBD), a chemical that has been used to treat everything from epilepsy to anxiety.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#91b94a>+145</color></b> / Calories <b><color=#ff872e>-65</color></b> \nHealing <b><color=#91b94a>+65</color></b> \nPoison <b><color=#91b94a>-5</color></b> \nMax Health <b><color=#91b94a>+5.0</color></b> <b>5m</b> \nDirty <b><color=#ff872e>+20</color></b></size></b>",
+    "Ingredients": {
+      "lowgradefuel": 20,
+      "seed.hemp": 5
+    }
+  },
+  "antiradpills{2}": {
+    "Name": "Cocaine",
+    "Image": "https://i.imgur.com/Cv86aRm.png",
+    "SkinID": 2786441978,
+    "Description": "<b><size=10>Strong drug and euphoriant. Mental effects may include an intense feeling of happiness, sexual arousal or loss of contact with reality. Physical symptoms may include a fast heart rate and sweating.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#ff872e>-100</color></b> / Calories <b><color=#ff872e>-100</color></b> \nInstant Health <b><color=#ff872e>-10</color></b> \nPoison <b><color=#ff872e>+10</color></b> \nRadiation <b><color=#ff872e>+100</color></b> \nOre Yield <b><color=#91b94a>+90.0%</color></b> <b>10m</b> \nDirty <b><color=#ff872e>+55</color></b></size></b>",
+    "Ingredients": {
+      "2786377113": 1,
+	  "2677781306": 3,
+	  "2786377789": 3
+    }
+  },
+  "chocolate": {
+    "Name": "Hemp Chocolate",
+    "Image": "https://i.imgur.com/RC9ITzg.png",
+    "SkinID": 2786380240,
+    "Description": "<b><size=10>Combining the antioxidant properties of dark chocolate with the anti-inflammatory qualities of hemp, these chocolates are a healthy choice.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#ff872e>-2</color></b> / Calories <b><color=#91b94a>+185</color></b> \nInstant Health <b><color=#91b94a>+2</color></b> \nHealing <b><color=#91b94a>+2</color></b> \nDirty <b><color=#ff872e>+5</color></b></size></b>",
+    "Ingredients": {
+      "chocolate": 1,
+      "seed.hemp": 1
+    }
+  },
+  "syringe.medical{1}": {
+    "Name": "Heroin",
+    "Image": "https://i.imgur.com/EWzMwDZ.png",
+    "SkinID": 2786377944,
+    "Description": "<b><size=10>It is typically injected, usually into a vein, but it can also be smoked, snorted, or inhaled. Common effects include respiratory depression, impaired mental function, constipation, and addiction.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#ff872e>-130</color></b> / Calories <b><color=#ff872e>-130</color></b> \nBleeding <b><color=#ff872e>+330</color></b> \nPoison <b><color=#ff872e>+30</color></b> \nRadiation <b><color=#ff872e>+330</color></b> \nMax Health <b><color=#91b94a>+30.0</color></b> <b>30m</b> \nDirty <b><color=#ff872e>+70</color></b></size></b>",
+    "Ingredients": {
+      "2786377789": 10,
+	  "blood": 5,
+	  "syringe.medical": 1
+    }
+  },
+  "largemedkit": {
+    "Name": "Joints Pack",
+    "Image": "https://i.imgur.com/j0fWWXd.png",
+    "SkinID": 2625764555,
+    "Description": "<b><size=10>A rolled cannabis cigarettes. Smoking them will make you high and addicted. You may also feel hungrier.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#ff872e>-20</color></b> / Calories <b><color=#ff872e>-20</color></b> \nHealing <b><color=#91b94a>+20</color></b> \nBleeding <b><color=#ff872e>+20</color></b> \nWood Yield <b><color=#91b94a>+400.0%</color></b> <b>10m</b> \nDirty <b><color=#ff872e>+40</color></b></size></b>",
+    "Ingredients": {
+      "paper": 3,
+      "2786379655": 3
+    }
+  },
+  "pumpkin": {
+    "Name": "Hemp Pumpkin",
+    "Image": "https://i.imgur.com/cCRPdND.png",
+    "SkinID": 2625763090,
+    "Description": "<b><size=10>Combining the pumpkin nutrients with the qualities of the weed, this pie is a good caloric solution.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#91b94a>+20</color></b> / Calories <b><color=#91b94a>+220</color></b> \nHealing <b><color=#91b94a>+12</color></b> \nDirty <b><color=#ff872e>+10</color></b></size></b>",
+    "Ingredients": {
+      "pumpkin": 1,
+      "2786379655": 1
+    }
+  },
+  "syringe.medical{2}": {
+    "Name": "Anti-Radiation Syringe",
+    "Image": "https://i.imgur.com/SE61ObB.png",
+    "SkinID": 2677782529,
+    "Description": "<b><size=10>Strong syringe used when irradiated to lower your radiation level. May cause extreme dehydration.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#ff872e>-17</color></b> \nInstant Health <b><color=#91b94a>+7</color></b> \nRadiation <b><color=#91b94a>-70</color></b> \nDirty <b><color=#ff872e>+7</color></b></size></b>",
+    "Ingredients": {
+      "sulfur": 60,
+      "yellow.berry": 4,
+	  "antiradpills": 2
+    }
+  },
+  "radiationresisttea{2}": {
+    "Name": "Sulfuric Acid",
+    "Image": "https://i.imgur.com/dJDNbVk.png",
+    "SkinID": 2677781306,
+    "Description": "<b><size=10>A mineral acid composed of the elements sulfur, bleach and other chemicals. Can be used in drug recipes or just drinked. Be careful, might be extremely poisonous.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#ff872e>-150</color></b> / Calories <b><color=#ff872e>-150</color></b> \nInstant Health <b><color=#ff872e>-5</color></b> \nPoison <b><color=#ff872e>+50</color></b> \nRadiation <b><color=#ff872e>+150</color></b> \nScrap Yield <b><color=#91b94a>+500.0%</color></b> <b>10m</b> \nDirty <b><color=#ff872e>+70</color></b></size></b>",
+    "Ingredients": {
+      "sulfur": 50,
+      "lowgradefuel": 15,
+      "bleach": 5
+    }
+  },
+  "radiationresisttea{3}": {
+    "Name": "Mojito Cocktail",
+    "Image": "https://i.imgur.com/6HLCuW4.png",
+    "SkinID": 2786378835,
+    "Description": "<b><size=10>Combination of sweetness, citrus, and herbaceous mint flavors is intended to complement the ethanol, and has made the mojito a popular summer drink.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#91b94a>+150</color></b> \nPoison <b><color=#91b94a>-5</color></b> \nRad Protection <b><color=#91b94a>+150.0</color></b> <b>15m</b> \nDirty <b><color=#91b94a>-5</color></b></size></b>",
+    "Ingredients": {
+      "2786440445": 8,
+      "2786378938": 5,
+      "2786434294": 3
+    }
+  },
+  "syringe.medical{3}": {
+    "Name": "Anti-Poison Syringe",
+    "Image": "https://i.imgur.com/5fQVh6m.png",
+    "SkinID": 2679720854,
+    "Description": "<b><size=10>Strong syringe used as a cure when poisoned.</size></b>",
+    "Stats": "<b><size=10>Instant Health <b><color=#91b94a>+7</color></b> \nPoison <b><color=#91b94a>-70</color></b> \nDirty <b><color=#ff872e>+7</color></b></size></b>",
+    "Ingredients": {
+	  "charcoal": 60,
+	  "blood": 3,
+	  "blueberries": 3
+    }
+  },
+  "apple.spoiled": {
+    "Name": "Magic Mushrooms",
+    "Image": "https://i.imgur.com/qsvQuRJ.png",
+    "SkinID": 2677781745,
+    "Description": "<b><size=10>Can cause hallucinations. Used in large enough doses, might have bad mental effects and make you high.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#91b94a>+9</color></b> / Calories <b><color=#91b94a>+9</color></b> \nInstant Health <b><color=#91b94a>+3</color></b> \nHealing <b><color=#91b94a>+9</color></b> \nBleeding <b><color=#ff872e>+3</color></b> \nPoison <b><color=#ff872e>+3</color></b> \nRadiation <b><color=#ff872e>+3</color></b> \nDirty <b><color=#ff872e>+9</color></b></size></b>",
+    "Ingredients": {
+      "sulfur": 1,
+	  "mushroom": 1
+    }
+  },
+  "radiationresisttea{4}": {
+    "Name": "Inhalant",
+    "Image": "https://i.imgur.com/4bZPqBr.png",
+    "SkinID": 2786378158,
+    "Description": "<b><size=10>Can be sniffed via the nose or mouth to produce intoxication. Not so deadly but highly addictive.</size></b>",
+    "Stats": "<b><size=10>Hydration <b><color=#91b94a>+11</color></b> / Calories <b><color=#ff872e>-11</color></b> \nPoison <b><color=#ff872e>+1</color></b> \nMax Health <b><color=#ff872e>-1.0</color></b> <b>1m</b> \nDirty <b><color=#ff872e>+11</color></b></size></b>",
+    "Ingredients": {
+      "glue": 3
+    }
+  },
+  "antiradpills{3}": {
+    "Name": "Fentanyl",
+    "Image": "https://i.imgur.com/s3w8TEM.png",
+    "SkinID": 2786377789,
+    "Description": "<b><size=10>A powerful opioid used as a pain medication and drugs processing.</size></b>",
+    "Stats": "<size=10><b>Hydration <b><color=#ff872e>-125</color></b> \nInstant Health <b><color=#ff872e>-25</color></b> \nRadiation <b><color=#ff872e>+25</color></b> \nDirty <b><color=#ff872e>+25</color></b></b></size>",
+    "Ingredients": {
+	  "2786379206": 2
+    }
+  },
+  "antiradpills{4}": {
+    "Name": "Pseudoephedrine",
+    "Image": "https://i.imgur.com/TtUotOc.png",
+    "SkinID": 2786379375,
+    "Description": "<b><size=10>A sympathomimetic drug of the phenethylamine and amphetamine chemical classes. It may be used as ingredient for processing meth.</size></b>",
+    "Stats": "<size=10><b>Hydration <b><color=#ff872e>-135</color></b> \nInstant Health <b><color=#ff872e>-35</color></b> \nPoison <b><color=#ff872e>+35</color></b> \nDirty <b><color=#ff872e>+35</color></b></b></size>",
+    "Ingredients": {
+      "2786438559": 1,
+	  "2677781306": 1,
+	  "2786434294": 1
+    }
+  },
+  "lowgradefuel{1}": {
+    "Name": "Ethanol",
+    "Image": "https://i.imgur.com/III553X.png",
+    "SkinID": 2786434294,
+    "Description": "<b><size=10>It is a psychoactive drug, recreational drug, and the active ingredient in alcoholic drinks production.</size></b>",
+    "Stats": "<size=10><b>(Non-Consumable)</b></size>",
+    "Ingredients": {
+	  "corn": 2
+    }
+  },
+  "fat.animal": {
+    "Name": "Coca Paste",
+    "Image": "https://i.imgur.com/sQMBXa9.png",
+    "SkinID": 2786377113,
+    "Description": "<b><size=10>The first crude extraction product of coca leaves from the coca plant. Used to proccess cocaine drug.</size></b>",
+    "Stats": "<size=10><b>(Non-Consumable)</b></size>",
+    "Ingredients": {
+      "2786433881": 8,
+	  "2786440445": 4,
+	  "crude.oil": 12
+    }
+  },
+  "can.tuna.empty": {
+    "Name": "Can of Weed",
+    "Image": "https://i.imgur.com/Lr7iXv3.png",
+    "SkinID": 2786376752,
+    "Description": "<b><size=10>Smelly tunna can full of high quality weed buds.</size></b>",
+    "Stats": "<size=10><b>(Non-Consumable)</b></size>",
+    "Ingredients": {
+	  "2786379655": 10,
+	  "can.tuna.empty": 1
+    }
+  },
+  "lowgradefuel": {
+    "Name": "Low Grade Fuel",
+    "Image": "https://rustlabs.com/img/items180/lowgradefuel.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Low Grade Fuel, used to power light sources.</size></b>",
+    "Stats": "<size=10><b>(Non-Consumable)</b></size>",
+    "Ingredients": {
+      "cloth": 1,
+      "fat.animal": 1
+    }
+  },
+  "maxhealthtea": {
+    "Name": "Basic Max Health Tea",
+    "Image": "https://rustlabs.com/img/items180/maxhealthtea.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases your maximum health.</size></b>",
+    "Stats": "<size=10><b>Max Health <color=#91b94a>+5%</color></b> <b>20m</b></size>",
+    "Ingredients": {
+      "red.berry": 3,
+      "yellow.berry": 1
+    }
+  },
+  "maxhealthtea.advanced": {
+    "Name": "Advanced Max Health Tea",
+    "Image": "https://rustlabs.com/img/items180/maxhealthtea.advanced.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases your maximum health.</size></b>",
+    "Stats": "<size=10><b>Max Health <color=#91b94a>+12.5%</color></b> <b>20m</b></size>",
+    "Ingredients": {
+      "maxhealthtea": 4
+    }
+  },
+  "maxhealthtea.pure": {
+    "Name": "Pure Max Health Tea",
+    "Image": "https://rustlabs.com/img/items180/maxhealthtea.pure.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases your maximum health.</size></b>",
+    "Stats": "<size=10><b>Max Health <color=#91b94a>+20%</color></b> <b>20m</b></size>",
+    "Ingredients": {
+      "maxhealthtea.advanced": 4
+    }
+  },
+  "healingtea": {
+    "Name": "Basic Healing Tea",
+    "Image": "https://rustlabs.com/img/items180/healingtea.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Restores health over time.</size></b>",
+    "Stats": "<size=10><b>Healing <color=#91b94a>+5</color></b></size>",
+    "Ingredients": {
+      "red.berry": 4
+    }
+  },
+  "healingtea.advanced": {
+    "Name": "Advanced Healing Tea",
+    "Image": "https://rustlabs.com/img/items180/healingtea.advanced.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Restores health over time.</size></b>",
+    "Stats": "<size=10><b>Healing <color=#91b94a>+5</color></b> \n<b>Max Healing Over Time <color=#91b94a>+50</color></b></size>",
+    "Ingredients": {
+      "healingtea": 4
+    }
+  },
+  "healingtea.pure": {
+    "Name": "Pure Healing Tea",
+    "Image": "https://rustlabs.com/img/items180/healingtea.pure.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Restores health over time.</size></b>",
+    "Stats": "<size=10><b>Healing <color=#91b94a>+10</color></b> \n<b>Max Healing Over Time <color=#91b94a>+75</color></b></size>",
+    "Ingredients": {
+      "healingtea.advanced": 4
+    }
+  },
+  "oretea": {
+    "Name": "Basic Ore Tea",
+    "Image": "https://rustlabs.com/img/items180/oretea.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases the amount of ore you receive.</size></b>",
+    "Stats": "<size=10><b>Ore Buff <color=#91b94a>+20%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "yellow.berry": 2,
+      "blue.berry": 2
+    }
+  },
+  "oretea.advanced": {
+    "Name": "Advanced Ore Tea",
+    "Image": "https://rustlabs.com/img/items180/oretea.advanced.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases the amount of ore you receive.</size></b>",
+    "Stats": "<size=10><b>Ore Buff <color=#91b94a>+35%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "oretea": 4
+    }
+  },
+  "oretea.pure": {
+    "Name": "Pure Ore Tea",
+    "Image": "https://rustlabs.com/img/items180/oretea.pure.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases the amount of ore you receive.</size></b>",
+    "Stats": "<size=10><b>Ore Buff <color=#91b94a>+60%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "oretea.advanced": 4
+    }
+  },
+  "woodtea": {
+    "Name": "Basic Wood Tea",
+    "Image": "https://rustlabs.com/img/items180/woodtea.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases the amount of wood you receive.</size></b>",
+    "Stats": "<size=10><b>Wood Buff <color=#91b94a>+50%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "red.berry": 2,
+      "blue.berry": 2
+    }
+  },
+  "woodtea.advanced": {
+    "Name": "Advanced Wood Tea",
+    "Image": "https://rustlabs.com/img/items180/woodtea.advanced.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases the amount of wood you receive.</size></b>",
+    "Stats": "<size=10><b>Wood Buff <color=#91b94a>+100%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "woodtea": 4
+    }
+  },
+  "woodtea.pure": {
+    "Name": "Pure Wood Tea",
+    "Image": "https://rustlabs.com/img/items180/woodtea.pure.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases the amount of wood you receive.</size></b>",
+    "Stats": "<size=10><b>Wood Buff <color=#91b94a>+200%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "woodtea.advanced": 4
+    }
+  },
+  "scraptea": {
+    "Name": "Basic Scrap Tea",
+    "Image": "https://rustlabs.com/img/items180/scraptea.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases the amount of scrap you receive.</size></b>",
+    "Stats": "<size=10><b>Scrap Buff <color=#91b94a>+50%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "yellow.berry": 2,
+      "white.berry": 2
+    }
+  },
+  "scraptea.advanced": {
+    "Name": "Advanced Scrap Tea",
+    "Image": "https://rustlabs.com/img/items180/scraptea.advanced.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases the amount of scrap you receive.</size></b>",
+    "Stats": "<size=10><b>Scrap Buff <color=#91b94a>+100%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "scraptea": 4
+    }
+  },
+  "scraptea.pure": {
+    "Name": "Pure Scrap Tea",
+    "Image": "https://rustlabs.com/img/items180/scraptea.pure.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Increases the amount of scrap you receive.</size></b>",
+    "Stats": "<size=10><b>Scrap Buff <color=#91b94a>+200%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "scraptea.advanced": 4
+    }
+  },
+  "radiationresisttea": {
+    "Name": "Basic Anti-Rad Tea",
+    "Image": "https://rustlabs.com/img/items180/radiationresisttea.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Reduces the amount of health lost from radiation.</size></b>",
+    "Stats": "<size=10><b>Rad Resistance <color=#91b94a>+5%</color></b>\n<b>Rad Exposure Resistance <color=#91b94a>+50%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "red.berry": 2,
+      "green.berry": 2
+    }
+  },
+  "radiationresisttea.advanced": {
+    "Name": "Advanced Anti-Rad Tea",
+    "Image": "https://rustlabs.com/img/items180/radiationresisttea.advanced.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Reduces the amount of health lost from radiation.</size></b>",
+    "Stats": "<size=10><b>Rad Resistance <color=#91b94a>+15%</color></b>\n<b>Rad Exposure Resistance <color=#91b94a>+50%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "radiationresisttea": 4
+    }
+  },
+  "radiationresisttea.pure": {
+    "Name": "Pure Anti-Rad Tea",
+    "Image": "https://rustlabs.com/img/items180/radiationresisttea.pure.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Reduces the amount of health lost from radiation.</size></b>",
+    "Stats": "<size=10><b>Rad Resistance <color=#91b94a>+25%</color></b>\n<b>Rad Exposure Resistance <color=#91b94a>+50%</color></b> <b>30m</b></size>",
+    "Ingredients": {
+      "radiationresisttea.advanced": 4
+    }
+  },
+    "explosives": {
+    "Name": "Explosives",
+    "Image": "https://rustlabs.com/img/items180/explosives.png",
+    "SkinID": 0,
+    "Description": "<b><size=10>Explosives are used in more powerful raiding devices. They cannot be used on their own, only as an ingredient.</size></b>",
+    "Stats": "<size=10><b>(Non-Consumable)</b></size>",
+    "Ingredients": {
+      "gunpowder": 50,
+      "lowgradefuel": 3,
+      "sulfur": 10,
+      "metal.fragments": 10
+    }
+  }
+}

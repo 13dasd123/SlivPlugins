@@ -1,0 +1,47 @@
+{
+  "HeavyExplosiveRounds": {
+    "PrimaryWeapon": {
+      "AmmoTypeShortName": "ammo.rifle.explosive",
+      "AmmoPrefabPath": "assets/prefabs/npc/m2bradley/maincannonshell.prefab",
+      "MuzzleEffect": "assets/prefabs/npc/patrol helicopter/effects/gun_fire.prefab",
+      "ProjectileType": 0,
+      "WeaponSpeed": 150.0,
+      "FireRate": 0.15,
+      "MinBlastRadius": 2.0,
+      "MaxBlastRadius": 5.0,
+      "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+      "Min Detonation Time for Timed Explosives": 0.0,
+      "Max Detonation Time for Timed Explosives": 0.0,
+      "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+      "TargetLocker: Time Before Losing the Lock": 0.0,
+      "TargetLocker: Time Required Before Locking Target": 0.0,
+      "RequiresAmmo": true,
+      "ClearAATargetOnFire": true,
+      "ShotsBeforeCoolDown": 0,
+      "BarrelConfiguration": 0,
+      "DamageTypes": [
+        {
+          "type": 11,
+          "amount": 40.0
+        },
+        {
+          "type": 16,
+          "amount": 5.0
+        }
+      ]
+    },
+    "SecondaryWeapon": null,
+    "DisplayShortName": "HER",
+    "DisplayFullName": "Heavy Explosive Rounds",
+    "WeaponPermission": "MinicopterCombat.HER",
+    "FlareShortName": "flare",
+    "HudConfiguration": 1,
+    "FlareFireRate": 1.0,
+    "FlareCooldownDecay": 3.0,
+    "FlaresBeforeCooldown": 6,
+    "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+    "UnlimitedFlares": false,
+    "FlaresEnabled": true,
+    "Enabled": true
+  }
+}

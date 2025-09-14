@@ -1,0 +1,602 @@
+[
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/tech_parts_2.prefab",
+    "Pos": "(2.987574, 0.09999833, -5.451984)",
+    "Rot": "(0, 313.9799, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/tech_parts_2.prefab",
+    "Pos": "(3.963, 3.1, -0.267)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/tech_parts_1.prefab",
+    "Pos": "(4.158144, 0.09999843, -0.8606907)",
+    "Rot": "(0, 270, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+    "Pos": "(-1.031, 3.483, 8.670)",
+    "Rot": "(0, 48.092, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+    "Pos": "(-6.815, 0.286, -2.471)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+    "Pos": "(3.593, -5.208, -6.612)",
+    "Rot": "(17.858, 316.929, 18.162)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+    "Pos": "(-3.395987, 3.966394, -15.83918)",
+    "Rot": "(0, 31.99843, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+    "Pos": "(2.899, 3.1, -6.965)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_fuel.prefab",
+    "Pos": "(-1.824613, 3.099999, -11.95276)",
+    "Rot": "(0, 270, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+    "Pos": "(-3.908683, 4.099999, -8.446733)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_tools.prefab",
+    "Pos": "(3.773625, 4.099998, 6.922107)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_tools.prefab",
+    "Pos": "(0.035, -5.508, -0.715)",
+    "Rot": "(10.519, 28.777, 341.613)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_underwater_advanced.prefab",
+    "Pos": "(-2.179916, -2.900002, 25.01846)",
+    "Rot": "(0, 90, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_underwater_basic.prefab",
+    "Pos": "(-2.189406, -2.900002, 16.33889)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_underwater_advanced.prefab",
+    "Pos": "(2.489247, -2.900001, 16.44996)",
+    "Rot": "(0, 90, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/tech_parts_2.prefab",
+    "Pos": "(-3.34424, -1.484246, 7.698946)",
+    "Rot": "(352.2758, 172.8493, 17.22434)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_tools.prefab",
+    "Pos": "(-1.885774, -2.068257, 10.61409)",
+    "Rot": "(339.8531, 12.80404, 356.347)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_medical.prefab",
+    "Pos": "(0.8885671, -1.852696, 7.667257)",
+    "Rot": "(7.244816, 7.793779, 352.6991)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+    "Pos": "(3.735659, -1.317858, -10.86645)",
+    "Rot": "(352.3518, 334.9262, 7.370183)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/tech_parts_2.prefab",
+    "Pos": "(-5.410645, -3.957277, 29.68005)",
+    "Rot": "(22.55388, 46.84509, 339.1349)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/tech_parts_1.prefab",
+    "Pos": "(5.079793, -4.023481, 29.64433)",
+    "Rot": "(10.13375, 321.297, 16.58362)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/tech_parts_1.prefab",
+    "Pos": "(2.875979, -4.031627, 14.29101)",
+    "Rot": "(341.7732, 40.00718, 12.17619)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/tech_parts_2.prefab",
+    "Pos": "(-2.961231, -5.269781, 12.7079)",
+    "Rot": "(13.12491, 131.954, 16.99251)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+    "Pos": "(0.5471305, -4.273133, 17.84483)",
+    "Rot": "(22.23921, 83.53383, 355.2294)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_tools.prefab",
+    "Pos": "(6.199594, 0.9637735, 29.18556)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+    "Pos": "(3.785959, 1.099998, 29.21896)",
+    "Rot": "(0, 284.7088, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_medical.prefab",
+    "Pos": "(-0.7534236, 3.158999, 14.40575)",
+    "Rot": "(0, 329.1177, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+    "Pos": "(-0.7975076, 4.524999, 14.4602)",
+    "Rot": "(0, 26.50321, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(4.615416, 0.8429465, 36.90097)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(3.00597, 3.099998, 38.01296)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_elite.prefab",
+    "Pos": "(4.300503, -5.028288, 39.19907)",
+    "Rot": "(335.7393, 241.2174, 23.98042)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(-2.985558, 3.099999, 38.07571)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_elite.prefab",
+    "Pos": "(-3.888702, -4.931534, 39.02612)",
+    "Rot": "(323.2758, 69.35847, 3.055558)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(6.964839, 0.09999894, 30.74861)",
+    "Rot": "(0, 270, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(2.999, 0.1, -2.988)",
+    "Rot": "(0, 270, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(-1.506157, 3.099999, 18.95016)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(-0.04447198, -5.527536, 22.14437)",
+    "Rot": "(1.280661E-06, 90, 9.550874)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(-0.4432497, 3.842946, 7.54077)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_elite.prefab",
+    "Pos": "(-4.02574, 0.09999856, 3.017235)",
+    "Rot": "(0, 90, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(-3.589365, -5.47286, 5.982949)",
+    "Rot": "(345.8764, 275.7095, 5.845716)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(4.051661, -5.012724, -17.71733)",
+    "Rot": "(18.25668, 63.03421, 341.5093)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_elite.prefab",
+    "Pos": "(3.140801, 3.099998, -16.99905)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_elite.prefab",
+    "Pos": "(-1.793735, -2.391687, -2.09664)",
+    "Rot": "(62.0295, 255.7282, 2.671836)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_elite.prefab",
+    "Pos": "(-3.196027, -1.681549, -8.313387)",
+    "Rot": "(350.9759, 358.3112, 351.8423)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_elite.prefab",
+    "Pos": "(-3.049987, 3.099998, -16.99905)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+    "Pos": "(-4.206119, -5.136451, -17.74028)",
+    "Rot": "(3.214125, 274.1144, 14.29114)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_1.prefab",
+    "Pos": "(5.898384, 0.4999986, 37.08206)",
+    "Rot": "(0, 82.1427, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_1.prefab",
+    "Pos": "(-0.02213009, 0.8879476, 24.72461)",
+    "Rot": "(0, 339.9623, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_1.prefab",
+    "Pos": "(-4.894178, 1.004616, 27.11566)",
+    "Rot": "(0, 339.9623, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_1.prefab",
+    "Pos": "(-4.894178, 1.004616, 16.95306)",
+    "Rot": "(0, 110.2313, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_1.prefab",
+    "Pos": "(-0.14165, 0.8879476, 12.0108)",
+    "Rot": "(0, 339.9623, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_1.prefab",
+    "Pos": "(-4.907117, 1.004616, 9.516851)",
+    "Rot": "(0, 290.2313, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_1.prefab",
+    "Pos": "(5.936469, 0.8879474, 6.271644)",
+    "Rot": "(0, 339.9623, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_1.prefab",
+    "Pos": "(2.01661, -2.490159, -2.030592)",
+    "Rot": "(25.44358, 285.5911, 9.35469)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_1.prefab",
+    "Pos": "(-6.724876, 1.1, -2.803313)",
+    "Rot": "(0, 10.14708, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_1.prefab",
+    "Pos": "(-6.744987, 0.286, -3.695674)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_2.prefab",
+    "Pos": "(6.043106, 0.8879474, 18.14309)",
+    "Rot": "(0, 28.9702, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_2.prefab",
+    "Pos": "(-4.907118, 1.004145, 22.84185)",
+    "Rot": "(0, 28.9702, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_2.prefab",
+    "Pos": "(-4.907118, 1.004145, 16.19228)",
+    "Rot": "(0, 279.1107, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_2.prefab",
+    "Pos": "(-4.907118, 1.004145, 19.07834)",
+    "Rot": "(0, 279.1107, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_2.prefab",
+    "Pos": "(-4.894178, 1.004145, 10.27764)",
+    "Rot": "(0, 99.11074, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_2.prefab",
+    "Pos": "(-0.0590647, 0.8879474, 5.463204)",
+    "Rot": "(0, 28.9702, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_2.prefab",
+    "Pos": "(-4.261319, 0.0999983, -1.695736)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_food_2.prefab",
+    "Pos": "(-3.352682, -2.296299, -18.21946)",
+    "Rot": "(16.91977, 333.1241, 12.56732)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+    "Pos": "(4.608282, 0.4911502, 33.19921)",
+    "Rot": "(81.31525, 90, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+    "Pos": "(4.416843, 0.4911502, 33.19921)",
+    "Rot": "(81.31525, 270, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(-4.103724, 3.099998, 35.97075)",
+    "Rot": "(0, 90, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+    "Pos": "(-6.649606, 1.525, 33.53415)",
+    "Rot": "(0, 270, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(-1.966, 0.1, 33.017)",
+    "Rot": "(0, 90, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(-3.535985, -4.781782, 36.57372)",
+    "Rot": "(352.0507, 319.0975, 350.4249)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(-3.346168, -2.337262, 33.74929)",
+    "Rot": "(10.10041, 26.22274, 352.7789)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(3.996023, 0.2859986, 29.30588)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+    "Pos": "(2.211847, -2.127216, 25.52783)",
+    "Rot": "(8.473978, 8.135485, 358.9447)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(2.172625, -5.395879, 27.14517)",
+    "Rot": "(15.36893, 84.63463, 16.06902)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+    "Pos": "(-3.687145, 3.099999, 29.30736)",
+    "Rot": "(0, 43.77426, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+    "Pos": "(-3.981075, 5.33935, 18.00038)",
+    "Rot": "(0, 90, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(-4.075784, 3.099998, 16.25533)",
+    "Rot": "(0, 90, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+    "Pos": "(-2.256253, -2.433136, 19.54687)",
+    "Rot": "(335.1177, 334.5487, 4.135408)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(2.40568, -2.273486, 10.95279)",
+    "Rot": "(12.03042, 318.326, 3.157715)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(2.202117, -2.433671, 1.923677)",
+    "Rot": "(3.389553, 291.6595, 7.139846)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+    "Pos": "(-0.6492133, -5.420252, 2.64706)",
+    "Rot": "(348.1099, 63.23441, 2.201063)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(3.489313, -2.374233, -17.75442)",
+    "Rot": "(359.5666, 19.49038, 20.85365)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(0.2129307, 3.099999, -2.961716)",
+    "Rot": "(0, 31.03378, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(1.130468, 3.099999, -6.374935)",
+    "Rot": "(0, 270, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+    "Pos": "(3.026941, 0.4449207, -7.670538)",
+    "Rot": "(293.1428, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+    "Pos": "(-4.120725, 3.099998, -14.54629)",
+    "Rot": "(0, 90, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+    "Pos": "(-3.693376, -5.02422, -15.31493)",
+    "Rot": "(2.678221, 291.194, 338.5957)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(0.8324235, -2.900002, 39.82632)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(3.583879, -5.102591, 36.56137)",
+    "Rot": "(354.5609, 348.49, 13.89837)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(0.8185016, 0.0999985, 35.20951)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(1.946207, 3.099998, 32.98571)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(-0.879, 0.1, -12.786)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(1.040837, 0.09999848, 34.0756)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(1.925649, 0.09999929, 34.39785)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(3.569399, -2.484717, 33.50639)",
+    "Rot": "(4.414253, 336.3725, 5.185988)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(3.869681, 3.099998, 29.1789)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(-6.708569, 1.525, 29.34461)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(-2.401795, -5.365112, 27.11777)",
+    "Rot": "(16.36811, 353.4928, 345.6067)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(0.8460738, 3.099998, 15.93119)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(2.317246, -2.570646, 20.6434)",
+    "Rot": "(342.0281, 358.7791, 4.34972)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(3.844901, 3.099997, 3.006402)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(-2.371164, -2.253332, 6.505143)",
+    "Rot": "(355.1398, 336.0567, 9.471772)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(-2.220055, -2.417653, 2.108117)",
+    "Rot": "(346.6268, 358.6376, 356.5982)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(3.563387, -5.781915, -0.3860245)",
+    "Rot": "(359.2452, 357.9166, 1.590338)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(3.53788, -4.660001, -15.25056)",
+    "Rot": "(19.0147, 351.0001, 353.3977)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(4.071169, 3.099998, -5.717368)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(4.061572, 3.099998, -15.95941)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+    "Pos": "(-4.088137, 3.099998, -7.033619)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(-6.808352, 0.09999864, -8.22273)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+    "Pos": "(-0.6985555, -2.838579, -18.84007)",
+    "Rot": "(3.771554, 345.5421, 1.976943)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2_food.prefab",
+    "Pos": "(2.410421, -2.374996, 37.89801)",
+    "Rot": "(352.4458, 339.3426, 353.8414)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2_food.prefab",
+    "Pos": "(-2.954252, 3.099999, 26.21859)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2_food.prefab",
+    "Pos": "(-6.881505, 0.0999985, 18.90894)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2_food.prefab",
+    "Pos": "(-6.847085, 0.0999985, 12.92497)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2_food.prefab",
+    "Pos": "(0.04526812, 3.099999, 2.205442)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2_food.prefab",
+    "Pos": "(6.822742, 0.0999985, -15.80905)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2_medical.prefab",
+    "Pos": "(6.835514, 0.09999859, 27.79458)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2_medical.prefab",
+    "Pos": "(-1.547121, 3.1, 26.20201)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2_medical.prefab",
+    "Pos": "(3.789941, 3.099998, 8.990211)",
+    "Rot": "(0, 0, 0)"
+  },
+  {
+    "Path": "assets/bundled/prefabs/radtown/crate_normal_2_medical.prefab",
+    "Pos": "(-6.844797, 0.09999856, -15.82213)",
+    "Rot": "(0, 0, 0)"
+  }
+]

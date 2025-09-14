@@ -1,0 +1,122 @@
+{
+  "MainPanel Settings": {
+    "AnchorMin": "1 0",
+    "AnchorMax": "1 0",
+    "OffsetMin": "0 0",
+    "OffsetMax": "0 0",
+    "Overlay or Hud": "Hud",
+    "Chat Tag": "[SvPanUi] "
+  },
+  "NameServer Settings": {
+    "AnchorMin": "0 0",
+    "AnchorMax": "0 0",
+    "OffsetMin": "-450 50",
+    "OffsetMax": "-280 70",
+    "Align": 4,
+    "Text color": "1 1 1 0.74",
+    "NameServer": "HULIRUST X10",
+    "Font size": 16,
+    "Font": "robotocondensed-bold.ttf"
+  },
+  "Economics Settings": {
+    "On/Off (true/false)": true,
+    "Parent OffsetMin": "-555 5",
+    "Parent OffsetMax": "-455 25",
+    "Parent Color": "255 106 0 0.50",
+    "$ OffsetMin": "0 0",
+    "$ OffsetMax": "30 20",
+    "$ font size": 14,
+    "$ text color": "1 1 1",
+    "$ text": "$",
+    "Balance text color": "1 1 1",
+    "Balance text font size": 14,
+    "Balance text OffsetMin": "30 0",
+    "Balance text OffsetMax": "90 20"
+  },
+  "ServerRewards Settings": {
+    "On/Off (true/false)": true,
+    "Parent OffsetMin": "-555 40",
+    "Parent OffsetMax": "-455 60",
+    "Parent Color": "255 106 0 0.50",
+    "RP OffsetMin": "0 0",
+    "RP OffsetMax": "30 20",
+    "RP font size": 14,
+    "RP text color": "1 1 1",
+    "RP text": "RP",
+    "Points color": "1 1 1",
+    "Points font size": 14,
+    "Points OffsetMin": "30 0",
+    "Points OffsetMax": "90 20",
+    "Timer": 30
+  },
+  "Time Settings": {
+    "AnchorMin": "0 0",
+    "AnchorMax": "0 0",
+    "OffsetMin": "-270 59",
+    "OffsetMax": "-215 80",
+    "Font size": 14,
+    "Font": "robotocondensed-bold.ttf",
+    "Align": 4,
+    "Timer": 10,
+    "Time true/false": true
+  },
+  "Image Settings": {
+    "Color of inactive images": "0 0 0 0.90",
+    "Color of active images": "255 106 0 0.90",
+    "Picture Bradley": "https://i.ibb.co/pLg31pD/22.png",
+    "Picture Air": "https://i.ibb.co/ccLFqXn/fighter-jet-silhouette.png",
+    "Picture Cargo": "https://i.ibb.co/8sxWfrJ/4.png",
+    "Picture Heli": "https://i.ibb.co/cXNqzNd/1.png",
+    "Picture Ch": "https://i.ibb.co/bL2V59h/military-helicopter.png",
+    "Picture Logo": "https://i.ibb.co/n8RBpxk/image.png"
+  },
+  "OnlinePanel Settings": {
+    "TextOnline": "<size=12><color=#fff>ONLINE</color>: <color=#eaff00>{0}</color> | <color=#fff>OFFLINE</color>: <color=#eaff00>{1}</color> | <color=#fff>JOIN</color>: <color=#eaff00>{2}</color></size>",
+    "ColorText": "#ffffffe9",
+    "ColorNumb": "#ffe500",
+    "Align": 4,
+    "Font size": 12,
+    "Font": "robotocondensed-bold.ttf",
+    "AnchorMin": "0 0",
+    "AnchorMax": "0 0",
+    "OffsetMin": "-450 2",
+    "OffsetMax": "-280 20"
+  },
+  "Bradley Icon Settings": {
+    "AnchorMin": "0 0",
+    "AnchorMax": "0 0",
+    "OffsetMin": "-310 20",
+    "OffsetMax": "-280 45"
+  },
+  "Air Icon Settings": {
+    "AnchorMin": "0 0",
+    "AnchorMax": "0 0",
+    "OffsetMin": "-345 20",
+    "OffsetMax": "-315 45"
+  },
+  "Cargo Icon Settings": {
+    "AnchorMin": "0 0",
+    "AnchorMax": "0 0",
+    "OffsetMin": "-380 20",
+    "OffsetMax": "-350 45"
+  },
+  "Heli Icon Settings": {
+    "AnchorMin": "0 0",
+    "AnchorMax": "0 0",
+    "OffsetMin": "-415 20",
+    "OffsetMax": "-385 45"
+  },
+  "Ch Icon Settings": {
+    "AnchorMin": "0 0",
+    "AnchorMax": "0 0",
+    "OffsetMin": "-450 20",
+    "OffsetMax": "-420 45"
+  },
+  "Logo Icon Settings": {
+    "On/Off Logo(true/false)": true,
+    "AnchorMin": "0 0",
+    "AnchorMax": "0 0",
+    "OffsetMin": "-270 5",
+    "OffsetMax": "-215 59"
+  }
+}

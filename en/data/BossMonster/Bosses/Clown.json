@@ -1,0 +1,168 @@
+{
+  "Enabled? [true/false]": true,
+  "Name": "Clown",
+  "Health": 5000.0,
+  "Roam Range": 50.0,
+  "Chase Range": 100.0,
+  "Attack Range Multiplier": 1.0,
+  "Sense Range": 50.0,
+  "Target Memory Duration [sec.]": 10.0,
+  "Scale damage": 0.5,
+  "Aim Cone Scale": 1.0,
+  "Detect the target only in the NPC's viewing vision cone? [true/false]": false,
+  "Vision Cone": 135.0,
+  "Speed": 7.5,
+  "Minimum time of appearance after death [sec.]": 3000.0,
+  "Maximum time of appearance after death [sec.]": 4200.0,
+  "Disable automatic respawning of boss after death? (True to disable auto respawn) [true/false]": false,
+  "Disable radio effects? [true/false]": true,
+  "Remove a corpse after death? (it is recommended to use the true value to improve performance) [true/false]": true,
+  "Wear items": [
+    {
+      "ShortName": "metal.facemask",
+      "SkinID (0 - default)": 2502755786
+    },
+    {
+      "ShortName": "burlap.shirt",
+      "SkinID (0 - default)": 2505372020
+    },
+    {
+      "ShortName": "burlap.gloves",
+      "SkinID (0 - default)": 2502759753
+    },
+    {
+      "ShortName": "burlap.trousers",
+      "SkinID (0 - default)": 2507111851
+    },
+    {
+      "ShortName": "shoes.boots",
+      "SkinID (0 - default)": 2507113985
+    }
+  ],
+  "Belt items": [
+    {
+      "ShortName": "shotgun.pump",
+      "Amount": 1,
+      "SkinID (0 - default)": 0,
+      "Mods": [],
+      "Ammo": "ammo.shotgun.fire"
+    },
+    {
+      "ShortName": "syringe.medical",
+      "Amount": 10,
+      "SkinID (0 - default)": 0,
+      "Mods": [],
+      "Ammo": ""
+    },
+    {
+      "ShortName": "grenade.molotov",
+      "Amount": 10,
+      "SkinID (0 - default)": 0,
+      "Mods": [],
+      "Ammo": ""
+    }
+  ],
+  "Kit (it is recommended to use the previous 2 settings to improve performance)": "",
+  "Marker settings": {
+    "Do you use the Marker? [true/false]": true,
+    "Radius": 0.2,
+    "Transparency": 0.6,
+    "Marker color": {
+      "r": 0.81,
+      "g": 0.25,
+      "b": 0.15
+    }
+  },
+  "The amount of economics that is given for killing the boss": {
+    "Economics": 0.0,
+    "Server Rewards (minimum 1)": 0,
+    "IQEconomic (minimum 1)": 0
+  },
+  "List of monument locations": [],
+  "If the boss ends up below ocean sea level, should the boss return to it's place of appearance? [true/false]": false,
+  "Type of navigation grid (0 - used mainly on the island, 1 - used mainly under water or under land, as well as outside the map, can be used on some monuments)": 0,
+  "The distance at which you can apply damage to the boss (use 0 at any distance)": 100.0,
+  "Notify in a chat about actions with the boss? [true/false]": true,
+  "The path to the crate that appears at the place of death (empty - not used)": "",
+  "Which loot table should the plugin use? (0 - default; 1 - own; 2 - AlphaLoot; 3 - CustomLoot; 4 - loot table of the Rust objects; 5 - combine the 1 and 4 methods)": 5,
+  "Loot table from prefabs (if the loot table type is 4 or 5)": {
+    "Minimum number of prefabs": 3,
+    "Maximum number of prefabs": 3,
+    "Use minimum and maximum values? [true/false]": false,
+    "List of prefabs": [
+      {
+        "Chance probability [0.0-100.0]": 100.0,
+        "The path to the prefab": "assets/prefabs/npc/patrol helicopter/heli_crate.prefab"
+      },
+      {
+        "Chance probability [0.0-100.0]": 100.0,
+        "The path to the prefab": "assets/rust.ai/agents/npcplayer/humannpc/scientist/scientistnpc_heavy.prefab"
+      },
+      {
+        "Chance probability [0.0-100.0]": 100.0,
+        "The path to the prefab": "assets/bundled/prefabs/radtown/crate_elite.prefab"
+      }
+    ]
+  },
+  "Own loot table (if the loot table type is 1 or 5)": {
+    "Minimum number of items": 2,
+    "Maximum number of items": 2,
+    "Use minimum and maximum values? [true/false]": false,
+    "List of items": [
+      {
+        "ShortName": "syringe.medical",
+        "Minimum": 15,
+        "Maximum": 25,
+        "Chance probability [0.0-100.0]": 100.0,
+        "Is this a blueprint? [true/false]": false,
+        "SkinID (0 - default)": 0,
+        "Name (empty - default)": ""
+      },
+      {
+        "ShortName": "scrap",
+        "Minimum": 100,
+        "Maximum": 200,
+        "Chance probability [0.0-100.0]": 100.0,
+        "Is this a blueprint? [true/false]": false,
+        "SkinID (0 - default)": 0,
+        "Name (empty - default)": ""
+      }
+    ]
+  },
+  "All actions that occur with the player within the NPC radius": {
+    "Use only one ability at a time? [true/false]": true,
+    "Radius (to disable all abilities, set the value to 0)": 50.0,
+    "Spikes ability cooldown time (to disable the ability, set the value -1)": -1,
+    "Applied damage to player from Spikes": 0.0,
+    "FireBall ability cooldown time (to disable the ability, set the value -1)": 60,
+    "Applied damage to player from FireBall": 10.0,
+    "ElectricShock ability cooldown time (to disable the ability, set the value -1)": -1,
+    "Applied damage to player from ElectricShock": 0.0,
+    "Wounded ability cooldown time (to disable the ability, set the value -1)": -1,
+    "Freeze ability cooldown time (to disable the ability, set the value -1)": -1,
+    "Animal Ability Settings": {
+      "Ability Cooldown Time (to disable the ability, set the value -1)": -1,
+      "Type of animal (Wolf, Bear)": "",
+      "Number of animals": 0,
+      "Despawn time animals": 0.0
+    },
+    "NPC Ability Settings": {
+      "Ability Cooldown Time (to disable the ability, set the value -1)": -1,
+      "NPC Settings": null,
+      "Number of NPCs": 0,
+      "Despawn time NPCs": 0.0
+    },
+    "Radiation": 0.0,
+    "Temperature": 0.0
+  },
+  "All actions that occur when applying NPC damage": {
+    "Disable all abilities when applying damage? [true/false]": false,
+    "Regeneration of health from the applied damage [%]": 0.0,
+    "The amount of calories consumed": 0.0,
+    "The amount of water consumed": 20.0,
+    "The amount of added radiation": 0.0,
+    "The amount of added bleeding": 0.0
+  },
+  "Use the invisibility ability? (use only for bosses with melee weapons) [true/false]": false,
+  "Enable damage to the boss with melee weapons only? [true/false]": false
+}

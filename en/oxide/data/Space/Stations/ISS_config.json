@@ -1,0 +1,1119 @@
+{
+  "Turret Settings": [
+    {
+      "Weapon Short Name": "smg.2",
+      "Hit Points": 100.0,
+      "Ammo Short Name": "ammo.pistol",
+      "Ammo Ammount": 100,
+      "Locations": [
+        {
+          "Position": "(2.985713, 1.622446, -42.29776)",
+          "Rotation": "(0.0, 225.0, 180.0)"
+        },
+        {
+          "Position": "(-2.959359, 1.622446, -42.29776)",
+          "Rotation": "(0.0, 135.0, 180.0)"
+        },
+        {
+          "Position": "(-2.959359, 1.622446, -38.77137)",
+          "Rotation": "(0.0, 90.0, 180.0)"
+        },
+        {
+          "Position": "(2.985713, 1.622446, -36.15368)",
+          "Rotation": "(0.0, 225.0, 180.0)"
+        },
+        {
+          "Position": "(0.3662696, -1.302698, -35.04354)",
+          "Rotation": "(0.0, 316.8, 0.0)"
+        },
+        {
+          "Position": "(-0.4835261, -1.304217, -27.23186)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        },
+        {
+          "Position": "(2.854259, 1.619801, -18.38924)",
+          "Rotation": "(0.0, 225.0, 180.0)"
+        },
+        {
+          "Position": "(-2.719029, 1.619801, -18.38924)",
+          "Rotation": "(0.0, 135.0, 180.0)"
+        },
+        {
+          "Position": "(0.2447261, 2.070338, -11.61908)",
+          "Rotation": "(0.0, 180.0, 180.0)"
+        },
+        {
+          "Position": "(4.812233, 2.067918, -4.973999)",
+          "Rotation": "(0.0, 315.0, 180.0)"
+        },
+        {
+          "Position": "(-4.670259, 2.067918, -4.973999)",
+          "Rotation": "(0.0, 45.0, 180.0)"
+        },
+        {
+          "Position": "(4.812233, 2.067918, -0.4364472)",
+          "Rotation": "(0.0, 225.0, 180.0)"
+        },
+        {
+          "Position": "(-4.746554, 2.067918, -0.4364472)",
+          "Rotation": "(0.0, 135.0, 180.0)"
+        },
+        {
+          "Position": "(2.841146, -0.7899466, 8.620406)",
+          "Rotation": "(0.0, 235.6, 0.0)"
+        },
+        {
+          "Position": "(-2.735224, -0.7899466, 8.620406)",
+          "Rotation": "(0.0, 145.6, 0.0)"
+        },
+        {
+          "Position": "(-0.0384019, -0.7594217, 12.78046)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(1.717773, -0.04895984, 24.38121)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        },
+        {
+          "Position": "(1.717773, -0.04895984, 30.35267)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        },
+        {
+          "Position": "(2.893733, 1.960039, 36.06076)",
+          "Rotation": "(0.0, 270.0, 180.0)"
+        },
+        {
+          "Position": "(2.744316, 1.964, 47.98292)",
+          "Rotation": "(0.0, 315.0, 180.0)"
+        },
+        {
+          "Position": "(-2.718921, 1.964, 47.98292)",
+          "Rotation": "(0.0, 45.0, 180.0)"
+        }
+      ]
+    }
+  ],
+  "Flame Turret Settings": [
+    {
+      "Hit Points": 100.0,
+      "Fuel": 75,
+      "Locations": [
+        {
+          "Position": "(-4.959988, -0.7594222, -14.84049)",
+          "Rotation": "(0.0, 159.9, 0.0)"
+        },
+        {
+          "Position": "(5.051162, -0.721922, -15.37398)",
+          "Rotation": "(0.0, 306.4, 0.0)"
+        },
+        {
+          "Position": "(-2.618572, -0.721922, -8.268158)",
+          "Rotation": "(0.0, 227.2, 0.0)"
+        },
+        {
+          "Position": "(4.99931, -0.7594221, -8.783689)",
+          "Rotation": "(0.0, 294.3, 0.0)"
+        },
+        {
+          "Position": "(2.530702, -0.8063692, 22.76538)",
+          "Rotation": "(0.0, 317.1, 0.0)"
+        }
+      ]
+    }
+  ],
+  "Bradley Settings": [
+    {
+      "Hit Points": 300.0,
+      "Damage Scale": 0.3,
+      "Viewable Distance": 100.0,
+      "Search Radius": 100.0,
+      "The multiplier of Machine-gun aim cone": 1.1,
+      "The multiplier of Machine-gun fire rate": 1.0,
+      "Amount of Machine-gun burst shots": 10,
+      "The time between shots of the main gun [sec.]": 10.0,
+      "The time between shots of the main gun in a fire rate [sec.]": 0.25,
+      "Locations": [
+        {
+          "Position": "(2.7692, -4.911471, -52.73658)",
+          "Rotation": "(0.0, 180.0, 180.0)"
+        },
+        {
+          "Position": "(2.7692, 6.028626, -52.73658)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        },
+        {
+          "Position": "(-2.640412, 6.028626, -52.73658)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        },
+        {
+          "Position": "(-2.640412, -4.911472, -52.73658)",
+          "Rotation": "(0.0, 180.0, 180.0)"
+        },
+        {
+          "Position": "(-0.10911, 1.957915, 44.297)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(0.2475556, -0.9930748, 44.34895)",
+          "Rotation": "(0.0, 0.0, 180.0)"
+        }
+      ]
+    }
+  ],
+  "Crate locations": [
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+      "Locations": [
+        {
+          "Position": "(5.189314, -3.573863, -49.15684)",
+          "Rotation": "(0.0, 304.9, 0.0)"
+        },
+        {
+          "Position": "(-5.147727, -3.573754, -49.13441)",
+          "Rotation": "(0.0, 240.0, 0.0)"
+        },
+        {
+          "Position": "(0.5579722, -1.273794, -36.34698)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-2.332473, -1.273793, -34.64754)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-3.927425, -0.7594217, -0.3385708)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-4.710398, 0.6490363, 10.28968)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-4.710398, -0.7004221, 10.28968)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-4.710398, 0.6490363, 11.55599)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-4.710398, -0.7004221, 11.55599)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-4.710398, 0.6490363, 13.23993)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-4.710398, -0.7004221, 13.23993)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-4.710398, -0.7004221, 14.50625)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-4.710398, 0.6490363, 14.50625)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(1.084825, -0.8063683, 18.42034)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(2.70261, 0.612925, 38.38348)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        },
+        {
+          "Position": "(2.70261, -0.7473693, 39.57265)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(1.557009, -0.8063697, 41.79637)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-1.369077, -0.8074105, 45.90837)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-1.386901, -0.7473693, 50.45493)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-2.600325, -0.7473693, 50.45493)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(2.487331, 0.6117656, 50.54531)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(1.273908, 0.6117656, 50.54531)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+      "Locations": [
+        {
+          "Position": "(-1.376211, -0.6937593, -46.25421)",
+          "Rotation": "(359.2, 357.0, 291.7)"
+        },
+        {
+          "Position": "(-1.363014, -1.273794, -44.0437)",
+          "Rotation": "(0.0, 84.0, 0.0)"
+        },
+        {
+          "Position": "(2.341439, -1.273794, -39.89403)",
+          "Rotation": "(0.0, 248.6, 0.0)"
+        },
+        {
+          "Position": "(1.727278, -1.273794, -33.60125)",
+          "Rotation": "(0.0, 275.6, 0.0)"
+        },
+        {
+          "Position": "(2.252669, -1.273794, -24.68391)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(2.746291, -0.7615427, -17.15336)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-3.793233, -0.7628005, -15.62403)",
+          "Rotation": "(0.0, 46.5, 0.0)"
+        },
+        {
+          "Position": "(-3.896437, -0.7594213, -9.603697)",
+          "Rotation": "(0.0, 32.9, 0.0)"
+        },
+        {
+          "Position": "(2.085406, 1.476915, -7.756851)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(2.713285, -0.7594212, -4.487082)",
+          "Rotation": "(0.0, 30.4, 0.0)"
+        },
+        {
+          "Position": "(2.713285, -0.7594212, -0.8413992)",
+          "Rotation": "(0.0, 359.3, 0.0)"
+        },
+        {
+          "Position": "(0.05724256, 0.6629687, 4.113947)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-0.152836, -0.6996401, 4.113947)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(0.05724256, 0.6629687, 5.498365)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-0.152836, -0.6996401, 5.498365)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(4.635146, -0.7004221, 11.41971)",
+          "Rotation": "(0.0, 92.4, 0.0)"
+        },
+        {
+          "Position": "(4.635146, -0.7004221, 13.23613)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(4.635146, -0.7004221, 14.49663)",
+          "Rotation": "(0.0, 38.2, 0.0)"
+        },
+        {
+          "Position": "(2.423465, 1.404935, 18.43609)",
+          "Rotation": "(0.0, 260.8, 0.0)"
+        },
+        {
+          "Position": "(-2.251437, 1.404935, 18.55211)",
+          "Rotation": "(0.0, 260.8, 0.0)"
+        },
+        {
+          "Position": "(-1.797073, -0.8074104, 19.76355)",
+          "Rotation": "(0.0, 318.5, 0.0)"
+        },
+        {
+          "Position": "(-2.580834, -0.80741, 25.0214)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(2.685329, -0.7473693, 38.30251)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(2.685329, 0.6103736, 39.59835)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-4.334435, -0.8074107, 40.99744)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-17.40535, -0.8074107, 40.99744)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-1.415128, -0.8074108, 41.91484)",
+          "Rotation": "(0.0, 81.1, 0.0)"
+        },
+        {
+          "Position": "(-4.334435, -0.8074107, 46.80836)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-17.40535, -0.8074107, 46.80836)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_normal_2_medical.prefab",
+      "Locations": [
+        {
+          "Position": "(2.505174, -0.4481673, -44.23176)",
+          "Rotation": "(0.0, 24.3, 0.0)"
+        },
+        {
+          "Position": "(2.486626, -1.273794, -29.16625)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(2.324189, -0.8063693, 26.57654)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(2.324189, -0.8063693, 28.20908)",
+          "Rotation": "(0.0, 285.4, 0.0)"
+        },
+        {
+          "Position": "(2.007295, 0.6038043, 34.12316)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(2.648095, -0.7473693, 34.12316)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+      "Locations": [
+        {
+          "Position": "(-2.475278, -0.3608748, -38.47162)",
+          "Rotation": "(0.0, 83.7, 0.0)"
+        },
+        {
+          "Position": "(-1.611127, -1.273794, -30.0469)",
+          "Rotation": "(0.0, 277.2, 0.0)"
+        },
+        {
+          "Position": "(-0.7102735, -1.273794, -24.93539)",
+          "Rotation": "(0.0, 359.3, 0.0)"
+        },
+        {
+          "Position": "(-1.824579, -1.273794, -18.67991)",
+          "Rotation": "(0.0, 345.4, 0.0)"
+        },
+        {
+          "Position": "(3.496416, -0.2972105, -12.98401)",
+          "Rotation": "(0.0, 270.0, 43.9)"
+        },
+        {
+          "Position": "(-2.454122, -0.7594219, -12.33518)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(4.135026, -0.1937964, -6.454376)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-2.009909, -0.2694337, -6.182127)",
+          "Rotation": "(0.0, 0.0, 44.3)"
+        },
+        {
+          "Position": "(-2.096891, -0.7594209, -5.148593)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-4.958095, -0.7594209, -2.935334)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-0.1836391, 2.027602, 2.217605)",
+          "Rotation": "(0.0, 42.4, 0.0)"
+        },
+        {
+          "Position": "(4.64221, -0.7004221, 10.12146)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(4.64221, 0.64776, 14.52902)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-2.599377, -0.8074107, 29.22636)",
+          "Rotation": "(0.0, 85.9, 0.0)"
+        },
+        {
+          "Position": "(-2.64856, 0.6103316, 34.63643)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-2.64856, -0.7473693, 34.63643)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-6.827972, -0.8074108, 40.98685)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(11.33999, 0.1025636, 41.27352)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(5.718812, 0.1025636, 41.27352)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(10.55878, 0.1025636, 46.42042)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(4.773212, 0.1025636, 46.42042)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-6.827972, -0.8074108, 46.79778)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(1.348927, -0.7473693, 50.39984)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-2.758103, 0.6067811, 50.39984)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-1.512698, 0.6067811, 50.39984)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(2.607414, -0.7473693, 50.62017)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/prefabs/deployable/locker/locker.deployed.prefab",
+      "Locations": [
+        {
+          "Position": "(2.708662, -1.302283, -33.03933)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        },
+        {
+          "Position": "(-2.534894, -1.302283, -29.80968)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(2.708662, -1.302283, -27.64965)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        },
+        {
+          "Position": "(-1.826658, -0.761543, -14.11023)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        },
+        {
+          "Position": "(1.949334, -0.761543, -13.61909)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-1.826658, -0.761543, -8.054416)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        },
+        {
+          "Position": "(1.949334, -0.761543, -7.652122)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(2.611589, -0.8335225, 18.02736)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        },
+        {
+          "Position": "(-2.476808, -0.8335225, 18.02736)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        },
+        {
+          "Position": "(2.61315, -0.8335225, 18.69143)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-2.475248, -0.8335225, 18.69143)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(1.195935, -0.8381345, 21.73359)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(0.6608528, -0.8424715, 32.94669)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        },
+        {
+          "Position": "(2.462252, -0.8381345, 32.94916)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        },
+        {
+          "Position": "(1.966879, -0.8369557, 40.72351)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-1.822231, -0.8369557, 40.72351)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(1.966879, -0.8369557, 46.95295)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        },
+        {
+          "Position": "(-1.849122, -0.8369557, 46.95295)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/prefabs/deployable/fridge/fridge.deployed.prefab",
+      "Locations": [
+        {
+          "Position": "(-0.6975189, -1.273795, -26.12539)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-2.17099, -1.273795, -26.12539)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-2.741015, -0.8074107, 20.53591)",
+          "Rotation": "(0.0, 122.9, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/foodbox.prefab",
+      "Locations": [
+        {
+          "Position": "(1.983591, -0.4877673, -21.47382)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(1.537015, -0.4877673, -20.2462)",
+          "Rotation": "(0.0, 288.1, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/prefabs/deployable/chinooklockedcrate/codelockedhackablecrate_oilrig.prefab",
+      "Locations": [
+        {
+          "Position": "(2.726836, -0.8967327, 49.02988)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        },
+        {
+          "Position": "(-0.01611136, -0.8398791, 50.50597)",
+          "Rotation": "(0.0, 181.3, 0.2)"
+        }
+      ]
+    }
+  ],
+  "Settings for Card Doors and NPCs": [
+    {
+      "Door prefab": "assets/bundled/prefabs/static/door.hinged.security.blue.prefab",
+      "Card type (0 - green, 1 - blue, 2 - red, 3 - space card)": 1,
+      "Door location": {
+        "Position": "(3.575068, -0.9255019, 43.83677)",
+        "Rotation": "(0.0, 0.0, 0.0)"
+      },
+      "Card reader location": {
+        "Position": "(3.540503, -0.9056165, 42.96527)",
+        "Rotation": "(0.0, 270.0, 0.0)"
+      },
+      "Button location": {
+        "Position": "(12.46583, -0.7474029, 43.81704)",
+        "Rotation": "(0.0, 270.0, 0.0)"
+      },
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {}
+    },
+    {
+      "Door prefab": "assets/bundled/prefabs/static/door.hinged.security.blue.prefab",
+      "Card type (0 - green, 1 - blue, 2 - red, 3 - space card)": 1,
+      "Door location": {
+        "Position": "(-3.424932, -0.9255019, 43.83677)",
+        "Rotation": "(0.0, 0.0, 0.0)"
+      },
+      "Card reader location": {
+        "Position": "(-3.389712, -0.9746962, 44.84081)",
+        "Rotation": "(0.0, 90.0, 0.0)"
+      },
+      "Button location": {
+        "Position": "(-18.35748, -0.7160419, 43.83976)",
+        "Rotation": "(0.0, 90.0, 0.0)"
+      },
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {}
+    },
+    {
+      "Door prefab": "assets/bundled/prefabs/static/door.hinged.security.red.prefab",
+      "Card type (0 - green, 1 - blue, 2 - red, 3 - space card)": 2,
+      "Door location": {
+        "Position": "(0.06406074, -0.9262038, 47.34779)",
+        "Rotation": "(0.0, 270.0, 0.0)"
+      },
+      "Card reader location": {
+        "Position": "(0.8782679, -1.090962, 47.29374)",
+        "Rotation": "(0.0, 180.0, 0.0)"
+      },
+      "Button location": {
+        "Position": "(-3.392143, -0.7790346, 49.04956)",
+        "Rotation": "(0.0, 90.0, 0.0)"
+      },
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {}
+    }
+  ],
+  "Setting up NPCs and basic Doors": [
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(1.08773, -1.386011, -41.65611)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {
+        "guard_1": [
+          {
+            "Position": "(2.366455, -1.247819, -37.94586)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-0.7891043, -1.247819, -40.1491)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          }
+        ]
+      }
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(-0.9149444, -1.386011, -35.65775)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {
+        "guard_1": [
+          {
+            "Position": "(-0.9507147, -1.247819, -28.72436)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(2.030047, -1.247819, -32.1338)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-1.518427, -1.247819, -33.29195)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          }
+        ]
+      }
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(1.08773, -1.386011, -26.65613)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {
+        "guard_1": [
+          {
+            "Position": "(2.573117, -1.247819, -22.63219)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-1.250943, -1.247819, -23.53676)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          }
+        ]
+      }
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(0.05952363, -0.888229, -17.70499)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {
+        "guard_1": [
+          {
+            "Position": "(-4.744178, -0.6959471, -6.68941)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(0.9125357, -0.7355671, -7.510805)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(2.934016, -0.7334461, -7.600674)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.092373, -0.7334459, -10.99162)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(4.884884, -0.7334467, -11.02521)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-4.628788, -0.733447, -12.20682)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-0.8864521, -0.7334463, -13.78167)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(4.88596, -0.7334467, -14.30465)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.329693, -0.733446, -16.81806)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(4.622639, -0.6959471, -17.07046)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          }
+        ]
+      }
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(1.57308, -0.8489375, -16.1548)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {}
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(-1.42692, -0.8489375, -16.1548)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {}
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(1.57308, -0.8489375, -10.1548)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {}
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(-1.42692, -0.8489375, -10.1548)",
+          "Rotation": "(0.0, 180.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {}
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(0.05952363, -0.888229, -5.704989)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {
+        "guard_1": [
+          {
+            "Position": "(-4.448248, -0.7334462, -1.365206)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(1.950736, -0.7355675, -1.909767)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-1.232892, -0.7334464, -4.116559)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          }
+        ]
+      }
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(1.52388, -0.888229, 0.295014)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-1.47612, -0.888229, 0.295014)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {
+        "guard_1": [
+          {
+            "Position": "(-1.210909, -0.7334467, 7.154671)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(2.625979, -0.7324052, 6.629161)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(2.625979, -0.7324052, 6.629161)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(1.357564, -0.7324051, 2.05584)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(1.357564, -0.7324051, 2.05584)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.784771, -0.733446, 1.258136)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.784771, -0.733446, 1.258136)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          }
+        ]
+      }
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(1.52388, -0.888229, 9.386294)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        },
+        {
+          "Position": "(-1.47612, -0.888229, 9.386294)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {
+        "guard_1": [
+          {
+            "Position": "(3.249485, -0.7334464, 13.79934)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(3.249485, -0.7334464, 13.79934)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-3.117701, -0.7334467, 13.38031)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-3.117701, -0.7334467, 13.38031)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(2.872248, -0.7334464, 10.77631)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(2.872248, -0.7334464, 10.77631)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.70831, -0.733447, 10.68126)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.70831, -0.733447, 10.68126)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          }
+        ]
+      }
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(0.05952363, -0.888229, 15.3722)",
+          "Rotation": "(0.0, 90.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {
+        "guard_1": [
+          {
+            "Position": "(-1.001382, -0.7814357, 19.02884)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-1.001382, -0.7814357, 19.02884)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(1.28724, -0.7803942, 17.19702)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(1.28724, -0.7803942, 17.19702)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          }
+        ]
+      }
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(-0.9149444, -0.8622546, 21.34227)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {
+        "guard_1": [
+          {
+            "Position": "(-2.523713, -0.7814355, 32.01616)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.523713, -0.7814355, 32.01616)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-0.004207861, -0.7830985, 31.50416)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-0.004207861, -0.7830985, 31.50416)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(1.043704, -0.7803942, 26.13212)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(1.043704, -0.7803942, 26.13212)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.647362, -0.7814357, 23.35401)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.647362, -0.7814357, 23.35401)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          }
+        ]
+      }
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(-0.9149444, -0.8622546, 33.34226)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {
+        "guard_1": [
+          {
+            "Position": "(2.786776, -0.7803943, 37.12674)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(2.786776, -0.7803943, 37.12674)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.515022, -0.781435, 36.81133)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          },
+          {
+            "Position": "(-2.515022, -0.781435, 36.81133)",
+            "Rotation": "(0.0, 0.0, 0.0)"
+          }
+        ]
+      }
+    },
+    {
+      "Prefab": "assets/prefabs/building/door.hinged/door.hinged.toptier.prefab",
+      "Lock the Door ? (Force Door Raiding)": false,
+      "Door locations ": [
+        {
+          "Position": "(0.06406074, -0.9262038, 40.34779)",
+          "Rotation": "(0.0, 270.0, 0.0)"
+        }
+      ],
+      "Settings for Static NPCs that appear when a door is opened (Preset name - positions)": {}
+    }
+  ],
+  "Settings for Static NPC that appear when the station spawns (Preset name - positions)": {
+    "guard_1": [
+      {
+        "Position": "(-0.373981, -1.247819, -43.50278)",
+        "Rotation": "(0.0, 0.0, 0.0)"
+      },
+      {
+        "Position": "(0.905169, -1.247818, -46.41625)",
+        "Rotation": "(0.0, 0.0, 0.0)"
+      },
+      {
+        "Position": "(-3.539089, -3.54778, -48.4953)",
+        "Rotation": "(0.0, 0.0, 0.0)"
+      },
+      {
+        "Position": "(3.116226, -3.55024, -49.48201)",
+        "Rotation": "(0.0, 0.0, 0.0)"
+      }
+    ]
+  }
+}

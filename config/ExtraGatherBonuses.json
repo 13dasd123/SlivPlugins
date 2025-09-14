@@ -1,0 +1,227 @@
+{
+  "A. Bonus list": [
+    {
+      "Item gathered to get bonus": "cloth",
+      "Permission": "extragatherbonuses.default",
+      "Maximal items that player can get by once": 1,
+      "Bonus list": [
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786379655,
+          "Display name": "Weed Bud",
+          "Chance": 55
+        },
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786379206,
+          "Display name": "Opium",
+          "Chance": 25
+        },
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786433881,
+          "Display name": "Coca Leaves",
+          "Chance": 25
+        },
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786438559,
+          "Display name": "Ephedra",
+          "Chance": 25
+        },
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786378938,
+          "Display name": "Mint Leaves",
+          "Chance": 25
+        }
+      ]
+    },
+    {
+      "Item gathered to get bonus": "wood",
+      "Permission": "extragatherbonuses.default",
+      "Maximal items that player can get by once": 1,
+      "Bonus list": [
+        {
+          "Shortname": "apple",
+          "Amount min": 1,
+          "Amount max": 3,
+          "Skin": 2786440445,
+          "Display name": "Lime",
+          "Chance": 85
+        }
+      ]
+    },
+    {
+      "Item gathered to get bonus": "cactusflesh",
+      "Permission": "extragatherbonuses.default",
+      "Maximal items that player can get by once": 1,
+      "Bonus list": [
+        {
+          "Shortname": "apple",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786440445,
+          "Display name": "Lime",
+          "Chance": 66
+        }
+      ]
+    },
+    {
+      "Item gathered to get bonus": "red.berry",
+      "Permission": "extragatherbonuses.default",
+      "Maximal items that player can get by once": 1,
+      "Bonus list": [
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786438559,
+          "Display name": "Ephedra",
+          "Chance": 55
+        },
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786379206,
+          "Display name": "Opium",
+          "Chance": 40
+        }
+      ]
+    },
+    {
+      "Item gathered to get bonus": "green.berry",
+      "Permission": "extragatherbonuses.default",
+      "Maximal items that player can get by once": 1,
+      "Bonus list": [
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786378938,
+          "Display name": "Mint Leaves",
+          "Chance": 55
+        },
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786438559,
+          "Display name": "Ephedra",
+          "Chance": 40
+        }
+      ]
+    },
+    {
+      "Item gathered to get bonus": "white.berry",
+      "Permission": "extragatherbonuses.default",
+      "Maximal items that player can get by once": 1,
+      "Bonus list": [
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786433881,
+          "Display name": "Coca Leaves",
+          "Chance": 55
+        },
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786378938,
+          "Display name": "Mint Leaves",
+          "Chance": 40
+        }
+      ]
+    },
+    {
+      "Item gathered to get bonus": "yellow.berry",
+      "Permission": "extragatherbonuses.default",
+      "Maximal items that player can get by once": 1,
+      "Bonus list": [
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786379206,
+          "Display name": "Opium",
+          "Chance": 55
+        },
+        {
+          "Shortname": "clone.black.berry",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786433881,
+          "Display name": "Coca Leaves",
+          "Chance": 40
+        }
+      ]
+    },
+	{
+      "Item gathered to get bonus": "bone.fragments",
+      "Permission": "extragatherbonuses.default",
+      "Maximal items that player can get by once": 1,
+      "Bonus list": [
+        {
+          "Shortname": "blood",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 0,
+          "Display name": "Blood",
+          "Chance": 55
+        }
+      ]
+    },
+    {
+      "Item gathered to get bonus": "sulfur.ore",
+      "Permission": "extragatherbonuses.default",
+      "Maximal items that player can get by once": 1,
+      "Bonus list": [
+        {
+          "Shortname": "gunpowder",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 2786547197,
+          "Display name": "Red Phosphorus",
+          "Chance": 33
+        },
+		{
+          "Shortname": "blood",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 0,
+          "Display name": "Blood",
+          "Chance": 33
+        },
+		{
+          "Shortname": "bleach",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 0,
+          "Display name": "Bleach",
+          "Chance": 33
+        },
+		{
+          "Shortname": "glue",
+          "Amount min": 1,
+          "Amount max": 1,
+          "Skin": 0,
+          "Display name": "Glue",
+          "Chance": 33
+        }
+      ]
+    }
+  ]
+}

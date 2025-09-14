@@ -1,0 +1,53 @@
+{
+  "ID": "",
+  "List of bosses": [
+	{
+      "Boss Name": "Clown",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "Evil",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "Franken",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "Frankenstein",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "Heavy",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "Horror",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "Jason",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "King of the Night",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "Michael Myers",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "Oni",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "Raptor",
+      "List of positions": []
+    },
+	{
+      "Boss Name": "Scary",
+      "List of positions": []
+    }
+  ]
+}

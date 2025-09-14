@@ -1,0 +1,40 @@
+{
+  "On/Off": true,
+  "Position (For standard monuments and events, do not fill in this parameter)": "",
+  "Radius": 50.0,
+  "Enable the display of the radius of the zone on the map": true,
+  "Enable the display of the zone marker on the map": true,
+  "Monument settings": {
+    "Temporary rules for those inside the monument area.": {
+      "Timed duration which the player will retaion ownership of the monument in seconds:": 1200,
+      "Warning time for owner of status expiration in seconds:": 120
+    },
+    "Temporary rules for those who left the monument area.": {
+      "The amount of time which the owner can leave the monument area and retain their title in seconds:": 300,
+      "Warning time for owner of status expiration in seconds:": 60
+    },
+    "Cooldown timer after becoming monument owner during which the player cannot claim the title again in seconds.": 1200.0,
+    "Rules for obtaining monument owner status.": {
+      "If True the player must meet ALL enabled conditions to receive Owner of the Monument status; If False the player must meet only one of the enabled conditions to receive Owner of the Monument status:": false,
+      "The player must stay in the monument zone for a this amount of time [seconds] To disable this parameter set the value to [-1]:": 60,
+      "The player must deal this amount of damage [total damage] To disable this parameter set the value to [-1]:": 100.0,
+      "The player must open the crate:": true,
+      "The player must open a keycard security door:": true,
+      "The player must start a quarry:": false,
+      "The player must start Giant Excavator:": false,
+      "The player will immediately receive the status of the owner, if he starts hacking the crate:": false
+    },
+    "Monument rules if not monument owner.": {
+      "Can a non owner enter or stay in the zone:": true,
+      "Can deal damage to NPCs if not an owner:": false,
+      "Can deal damage to tanks if not an owner:": false,
+      "Can deal damage to barrel if not an owner:": false,
+      "Can crates be looted if not an owner:": false,
+      "Can crates be hacked if not an owner:": false,
+      "Can backpacks be looted if not an owner:": false,
+      "Can recycler be used if not an owner:": false,
+      "Can NPCs target players if not an owner:": true,
+      "Can tanks target players if not an owner:": true
+    }
+  }
+}

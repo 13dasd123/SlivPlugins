@@ -1,0 +1,20 @@
+{
+  "servers": [
+        {
+            "ip": "IP 1 (WITHOUR ANY PORT)",
+            "port": RCON Port 1,
+            "password": "RCON Password 1",
+            "server_name": "Server Name 1"
+        }
+  ],
+  "token": "BOT Token",
+  "guildId": "Guild ID where the bot will be used",
+  "channelId": "Channel ID where users will send the skins",
+  "logs": "Channel ID where logs will appear",
+  "nameStatus": "Playing to...",
+  "cooldown": "Number in minutes, it will be the cooldown between Skin and Skin.",
+  "authorizedRole": "The DiscordID of the users that are authorized to send theirs skins.",
+  "staffRole": "StaffRoleID",
+  "pluginSkins": "skinbox/lskin/custom",
+  "customCommand": "Plugin custom command without any ID, just the command before the SkinID."
+}

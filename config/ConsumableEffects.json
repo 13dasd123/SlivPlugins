@@ -1,0 +1,30 @@
+{
+  "Overdose": {
+    "Overdose (dirty) Enabled.": true,
+    "Reset Overdose (dirty) on death.": false,
+    "Overdose (dirty) Limit.": 100.0,
+    "Buff applied when overdose limit is reached (buff name from data file).": "overdose_debuff",
+    "Show effect tooltips when item is held.": true
+  },
+  "UI Overlays (you can add your own)": {
+    "Formating 'unique name', 'asset link from game files(rust color code)'": {
+      "healing_overlay": "assets/content/ui/overlay_poisoned.png(0.67 1.00 0.33 1.0)",
+      "orange_overlay": "assets/content/ui/overlay_poisoned.png(1.00 0.40 0.00 1.00)",
+      "lightorange_overlay": "assets/content/ui/overlay_freezing.png(1.00 0.62 0.36 0.7)",
+      "hurt_overlay": "assets/content/ui/overlay_freezing.png(0.56 0.20 0.15 1.0)",
+      "overdose_overlay": "assets/content/ui/ui.background.transparent.radial.psd(0.56 0.20 0.15 1.0)",
+      "blue_overlay": "assets/content/ui/ui.background.transparent.linear.psd(0.16 0.34 0.49 0.9)",
+      "lightblue_overlay": "assets/content/ui/overlay_poisoned.png(0.16 0.34 0.49 1.0)",
+      "white_overlay": "assets/content/ui/overlay_poisoned.png(1.00 1.00 1.00 1.0)",
+      "yellow_overlay": "assets/content/ui/overlay_freezing.png(1.00 0.88 0.21 1.0)",
+      "limegreen_overlay": "assets/content/ui/ui.background.transparent.radial.psd(0.67 1.00 0.33 1.0)",
+      "brown_overlay": "assets/content/ui/overlay_freezing.png(0.56 0.43 0.35 1.00)",
+      "purple_overlay": "assets/content/ui/ui.background.transparent.linear.psd(0.58 0.34 0.92 0.7)",
+      "cyanblue_overlay": "assets/content/ui/ui.background.transparent.radial.psd(0.00 1.00 0.90 0.7)",
+      "syringe_red": "assets/content/ui/ui.background.transparent.radial.psd(0.31 0.37 0.20 1.0)",
+      "colared_overlay": "assets/content/ui/overlay_poisoned.png(0.90 0.11 0.17 1.00)",
+      "pseudo_overlay": "assets/content/ui/overlay_poisoned.png(0.16 0.62 0.96 0.8)",
+      "fentanyl_overlay": "assets/content/ui/overlay_poisoned.png(0.84 0.00 0.00 0.8)"
+    }
+  }
+}

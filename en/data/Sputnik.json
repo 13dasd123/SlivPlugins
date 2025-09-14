@@ -1,0 +1,2017 @@
+{
+  "sputnik_1": [
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(3.8, 0.0, 1.9)",
+      "rot": "(0.0, 222.8, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(3.1, 0.0, 2.5)",
+      "rot": "(0.0, 42.8, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(3.2, 0.2, 2.6)",
+      "rot": "(0.0, 312.8, 30.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(2.8, -0.2, 2.2)",
+      "rot": "(74.7, 42.8, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(4.1, 0.2, 1.9)",
+      "rot": "(0.0, 312.8, 30.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(4.2, -0.2, 2.1)",
+      "rot": "(74.7, 222.8, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(3.7, 2.0, -3.6)",
+      "rot": "(14.1, 270.0, 31.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(1.8, 1.6, -3.6)",
+      "rot": "(14.1, 270.0, 31.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(1.8, 1.5, -4.4)",
+      "rot": "(14.1, 270.0, 31.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 22.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 252.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 226.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.5, 1.0, -5.5)",
+      "rot": "(0.0, 90.0, 90.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 180.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 202.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 281.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 252.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 22.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 281.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 304.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 330.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 202.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 180.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 226.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 150.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 22.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 226.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 252.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 281.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 330.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 304.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 202.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 180.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 150.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.3, 1.1, -6.8)",
+      "rot": "(0.0, 0.0, 300.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.3, 0.8, -6.8)",
+      "rot": "(0.0, 0.0, 240.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(3.7, 2.1, -3.6)",
+      "rot": "(345.9, 90.0, 211.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(3.7, 2.0, -4.4)",
+      "rot": "(14.1, 270.0, 31.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(3.7, 2.1, -4.4)",
+      "rot": "(345.9, 90.0, 211.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(1.8, 1.6, -4.4)",
+      "rot": "(345.9, 90.0, 211.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(1.8, 1.6, -3.6)",
+      "rot": "(345.9, 90.0, 211.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 180.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(0.3, 0.9, -3.5)",
+      "rot": "(0.0, 90.0, 90.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.0, 1.4, -4.6)",
+      "rot": "(270.0, 0.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 22.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 226.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 202.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 304.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 281.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 330.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 304.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 252.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 150.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 330.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 150.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/frankensteintable/frankensteintable.deployed.prefab",
+      "pos": "(-2.2, 1.0, 4.6)",
+      "rot": "(69.3, 38.9, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-2.6, 1.2, 5.5)",
+      "rot": "(69.3, 38.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-1.8, 0.4, 4.9)",
+      "rot": "(0.0, 308.9, 264.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-2.7, 0.5, 5.3)",
+      "rot": "(317.9, 38.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-2.5, 0.6, 5.4)",
+      "rot": "(54.5, 218.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/waterpump/water.pump.deployed.prefab",
+      "pos": "(-1.3, 1.0, 3.7)",
+      "rot": "(339.3, 39.0, 90.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-2.3, 1.3, 4.2)",
+      "rot": "(290.7, 218.9, 90.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-2.2, 0.7, 4.4)",
+      "rot": "(69.3, 38.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.4, 0.7, 4.5)",
+      "rot": "(69.3, 38.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-2.9, 1.7, 5.1)",
+      "rot": "(13.2, 38.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-3.3, 0.4, 6.1)",
+      "rot": "(0.0, 308.9, 264.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-3.7, 0.1, 5.6)",
+      "rot": "(0.0, 308.9, 210.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-2.9, 1.2, 4.9)",
+      "rot": "(89.2, 218.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.1, 0.3, 4.9)",
+      "rot": "(8.2, 38.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-5.3, 1.3, 5.9)",
+      "rot": "(53.6, 218.9, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-5.5, 0.8, 0.7)",
+      "rot": "(29.9, 244.7, 283.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-5.5, 1.1, 0.4)",
+      "rot": "(29.9, 244.7, 343.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-5.9, 0.3, 0.1)",
+      "rot": "(346.2, 162.8, 59.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-5.7, 0.5, 0.3)",
+      "rot": "(29.9, 244.7, 218.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-5.3, 0.5, 0.7)",
+      "rot": "(29.9, 244.7, 224.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-5.9, 0.3, 0.1)",
+      "rot": "(56.3, 94.8, 25.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-5.3, 1.0, 0.1)",
+      "rot": "(29.9, 244.7, 224.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-5.7, 0.5, 0.2)",
+      "rot": "(29.9, 244.7, 86.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-5.1, 0.5, 0.4)",
+      "rot": "(29.9, 244.7, 343.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-5.1, 0.7, 0.1)",
+      "rot": "(29.9, 244.7, 283.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-6.2, 0.1, 0.0)",
+      "rot": "(29.9, 244.7, 218.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.3, 1.5, 4.6)",
+      "rot": "(317.9, 38.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-2.3, 0.1, 4.4)",
+      "rot": "(0.0, 308.9, 210.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-4.3, 1.1, 6.5)",
+      "rot": "(0.0, 128.9, 69.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-4.5, 1.3, 6.3)",
+      "rot": "(0.0, 128.9, 9.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-4.3, 0.7, 6.4)",
+      "rot": "(0.0, 128.9, 310.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-4.5, 0.6, 6.2)",
+      "rot": "(0.0, 128.9, 9.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-4.7, 1.2, 6.0)",
+      "rot": "(0.0, 128.9, 310.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-4.7, 0.8, 6.0)",
+      "rot": "(0.0, 128.9, 69.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-4.1, 1.7, 5.1)",
+      "rot": "(0.0, 128.9, 349.2)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-5.2, 0.5, 5.9)",
+      "rot": "(69.1, 38.9, 180.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-4.3, 1.0, 7.2)",
+      "rot": "(293.8, 218.9, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-4.4, 1.5, 7.0)",
+      "rot": "(288.5, 218.9, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-4.7, 0.1, 6.6)",
+      "rot": "(12.4, 38.9, 180.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-2.6, 1.7, 3.9)",
+      "rot": "(0.0, 128.9, 349.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/gates/rfreceiver/rfreceiver.prefab",
+      "pos": "(-1.2, 1.4, 4.7)",
+      "rot": "(0.0, 308.9, 290.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-2.2, 1.9, 4.4)",
+      "rot": "(0.0, 128.9, 42.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-1.5, 1.2, 4.6)",
+      "rot": "(290.7, 218.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-4.3, 0.6, 7.1)",
+      "rot": "(50.7, 218.9, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-4.5, 0.3, 6.9)",
+      "rot": "(52.8, 218.9, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.3, 0.7, 4.4)",
+      "rot": "(290.7, 218.9, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/app/smartalarm/smartalarm.prefab",
+      "pos": "(-2.2, 1.3, 5.8)",
+      "rot": "(327.3, 294.9, 294.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.2, 1.5, 4.5)",
+      "rot": "(319.3, 38.9, 90.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-3.6, 2.1, 5.3)",
+      "rot": "(19.7, 89.9, 30.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-4.6, 1.7, 6.8)",
+      "rot": "(352.0, 218.9, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-5.1, 1.7, 6.1)",
+      "rot": "(53.6, 218.9, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-4.9, 1.8, 6.4)",
+      "rot": "(349.9, 218.9, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-5.4, 0.9, 5.8)",
+      "rot": "(69.1, 38.9, 180.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-4.0, 0.9, 5.9)",
+      "rot": "(283.3, 39.2, 90.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-5.1, 0.2, 6.2)",
+      "rot": "(8.5, 38.9, 180.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-5.7, 0.5, 0.3)",
+      "rot": "(29.9, 244.7, 260.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-5.7, 0.6, 0.2)",
+      "rot": "(29.9, 244.7, 305.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-5.7, 0.5, 0.2)",
+      "rot": "(29.9, 244.7, 45.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-5.9, 0.6, 0.6)",
+      "rot": "(348.5, 328.0, 120.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-6.2, 0.2, 0.0)",
+      "rot": "(29.9, 244.7, 260.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-6.3, 0.3, -0.1)",
+      "rot": "(29.9, 244.7, 305.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-6.2, 0.2, -0.1)",
+      "rot": "(29.9, 244.7, 45.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-5.9, 0.8, 0.2)",
+      "rot": "(303.7, 274.8, 154.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-7.0, -0.1, 0.1)",
+      "rot": "(348.5, 328.0, 300.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-7.0, 0.1, -0.3)",
+      "rot": "(303.7, 274.8, 334.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-5.6, 0.1, 0.5)",
+      "rot": "(52.4, 23.1, 144.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-5.5, 0.1, 0.2)",
+      "rot": "(56.3, 94.8, 205.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-6.6, -0.6, -0.3)",
+      "rot": "(56.3, 94.8, 25.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-6.7, -0.6, -0.1)",
+      "rot": "(52.4, 23.1, 324.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-5.8, 0.3, 0.6)",
+      "rot": "(22.6, 348.6, 122.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-6.9, -0.4, 0.1)",
+      "rot": "(22.6, 348.6, 302.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-6.9, -0.1, -0.4)",
+      "rot": "(29.9, 244.7, 305.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-6.8, -0.2, -0.3)",
+      "rot": "(29.9, 244.7, 260.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-6.8, -0.2, -0.2)",
+      "rot": "(29.9, 244.7, 218.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 72.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/waterpump/water.pump.deployed.prefab",
+      "pos": "(-0.1, 1.1, -2.4)",
+      "rot": "(270.0, 0.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-0.3, 1.1, -6.8)",
+      "rot": "(0.0, 0.0, 240.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 124.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-6.2, 0.2, 0.0)",
+      "rot": "(29.9, 244.7, 86.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-6.8, -0.2, -0.3)",
+      "rot": "(29.9, 244.7, 86.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 101.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-0.3, 0.9, -3.5)",
+      "rot": "(0.0, 270.0, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.5, 1.0, -6.3)",
+      "rot": "(0.0, 270.0, 270.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 124.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 46.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 72.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-1.9, 0.7, -3.6)",
+      "rot": "(345.9, 90.0, 211.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-1.8, 0.6, -3.6)",
+      "rot": "(14.1, 270.0, 31.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-1.8, 0.6, -4.4)",
+      "rot": "(14.1, 270.0, 31.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-1.9, 0.7, -4.4)",
+      "rot": "(345.9, 90.0, 211.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-3.7, 0.2, -3.6)",
+      "rot": "(14.1, 270.0, 31.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-3.7, 0.2, -3.6)",
+      "rot": "(345.9, 90.0, 211.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-3.7, 0.2, -4.4)",
+      "rot": "(14.1, 270.0, 31.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-3.7, 0.2, -4.4)",
+      "rot": "(345.9, 90.0, 211.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-5.5, 0.4, -0.1)",
+      "rot": "(11.5, 148.0, 239.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-6.6, -0.3, -0.6)",
+      "rot": "(11.5, 148.0, 59.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-5.6, 0.6, -0.2)",
+      "rot": "(337.4, 168.6, 237.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-6.7, -0.1, -0.7)",
+      "rot": "(337.4, 168.6, 57.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-5.8, 0.8, 0.0)",
+      "rot": "(307.6, 203.1, 215.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-6.9, 0.1, -0.5)",
+      "rot": "(307.6, 203.1, 35.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -3.7)",
+      "rot": "(0.0, 0.0, 46.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 46.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 72.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 101.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 124.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.0, 1.3, -6.8)",
+      "rot": "(0.0, 0.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.0, 0.6, -6.8)",
+      "rot": "(0.0, 0.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-6.8, -0.2, -0.3)",
+      "rot": "(29.9, 244.7, 45.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 124.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 72.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.5)",
+      "rot": "(0.0, 0.0, 46.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-0.3, 0.8, -6.8)",
+      "rot": "(0.0, 0.0, 300.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -4.6)",
+      "rot": "(0.0, 0.0, 101.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 1.0, -5.6)",
+      "rot": "(0.0, 0.0, 101.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(0.0, 1.0, -6.0)",
+      "rot": "(270.0, 0.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(0.445, -1.2, -3.1)",
+      "rot": "(0.0, 90.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(0.445, -1.2, -5.9)",
+      "rot": "(0.0, 90.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(3.5, -1.2, 2.1)",
+      "rot": "(0.0, 42.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(-2.1, -1.2, 4.581)",
+      "rot": "(0.0, 42.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(-3.8, -1.2, 5.62)",
+      "rot": "(0.0, 42.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(-6.277, -1.2, -0.181)",
+      "rot": "(0.0, 338.0, 0.0)"
+    }
+  ],
+  "debris_1": [
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(2.3, -0.6, 1.2)",
+      "rot": "(52.4, 203.1, 324.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.2, 0.1, 0.7)",
+      "rot": "(52.4, 203.1, 144.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(2.7, 0.1, 1.4)",
+      "rot": "(303.7, 94.8, 334.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.6, 0.8, 0.9)",
+      "rot": "(303.7, 94.8, 154.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.1, 0.1, 1.0)",
+      "rot": "(56.3, 274.8, 205.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(2.2, -0.6, 1.5)",
+      "rot": "(56.3, 274.8, 25.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.9, 1.0, 1.0)",
+      "rot": "(29.9, 64.7, 224.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.7, 0.5, 0.8)",
+      "rot": "(29.9, 64.7, 343.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.7, 0.7, 1.1)",
+      "rot": "(29.9, 64.7, 283.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(1.1, 0.8, 0.5)",
+      "rot": "(29.9, 64.7, 283.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(1.1, 1.1, 0.7)",
+      "rot": "(29.9, 64.7, 343.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.9, 0.5, 0.5)",
+      "rot": "(29.9, 64.7, 224.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(2.4, -0.2, 1.5)",
+      "rot": "(29.9, 64.7, 86.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(1.8, 0.2, 1.2)",
+      "rot": "(29.9, 64.7, 86.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(1.3, 0.5, 0.9)",
+      "rot": "(29.9, 64.7, 86.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(1.3, 0.5, 0.9)",
+      "rot": "(29.9, 64.7, 218.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(1.5, 0.3, 1.1)",
+      "rot": "(346.2, 342.8, 59.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(1.5, 0.3, 1.1)",
+      "rot": "(56.3, 274.8, 25.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(2.5, -0.2, 1.4)",
+      "rot": "(29.9, 64.7, 218.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(2.5, -0.2, 1.4)",
+      "rot": "(29.9, 64.7, 260.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(1.8, 0.2, 1.2)",
+      "rot": "(29.9, 64.7, 45.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(1.9, 0.2, 1.1)",
+      "rot": "(29.9, 65.4, 260.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(1.9, 0.1, 1.1)",
+      "rot": "(29.9, 64.7, 218.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(1.3, 0.5, 1.0)",
+      "rot": "(29.9, 64.7, 45.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(1.3, 0.5, 0.9)",
+      "rot": "(29.9, 64.7, 260.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(2.4, -0.2, 1.5)",
+      "rot": "(29.9, 64.7, 45.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(2.5, -0.1, 1.5)",
+      "rot": "(29.9, 64.7, 305.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(2.3, -0.1, 1.8)",
+      "rot": "(337.4, 348.6, 57.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.4, 0.8, 1.2)",
+      "rot": "(307.6, 23.1, 215.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(1.9, 0.3, 1.2)",
+      "rot": "(29.9, 64.7, 305.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(2.5, 0.1, 1.7)",
+      "rot": "(307.6, 23.1, 35.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(2.2, -0.3, 1.8)",
+      "rot": "(11.5, 328.0, 59.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.3, 0.6, 1.3)",
+      "rot": "(337.4, 348.6, 237.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.1, 0.4, 1.3)",
+      "rot": "(11.5, 328.0, 239.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(1.3, 0.6, 1.0)",
+      "rot": "(29.9, 64.7, 305.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(2.6, -0.1, 1.1)",
+      "rot": "(348.5, 148.0, 300.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.6, 0.6, 0.6)",
+      "rot": "(348.5, 148.0, 120.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(2.5, -0.4, 1.1)",
+      "rot": "(22.6, 168.6, 302.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.4, 0.3, 0.5)",
+      "rot": "(22.6, 168.6, 122.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-2.9, 0.1, 2.6)",
+      "rot": "(5.7, 304.5, 34.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-3.2, -0.3, 2.1)",
+      "rot": "(70.0, 50.3, 16.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-1.8, 0.3, -0.7)",
+      "rot": "(2.1, 248.2, 273.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-1.8, -0.1, 2.2)",
+      "rot": "(77.2, 188.6, 333.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-2.4, 0.2, -1.0)",
+      "rot": "(2.1, 248.2, 273.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-2.0, 0.3, 1.9)",
+      "rot": "(5.7, 304.5, 34.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.0, -0.1, 2.4)",
+      "rot": "(356.1, 34.1, 275.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-2.2, 0.0, 1.9)",
+      "rot": "(3.9, 214.1, 264.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-2.4, 0.2, -1.0)",
+      "rot": "(2.1, 248.2, 231.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-1.8, 0.3, -0.7)",
+      "rot": "(2.1, 248.2, 231.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(0.9, -0.1, -1.9)",
+      "rot": "(74.1, 75.4, 343.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(1.4, 0.2, -1.9)",
+      "rot": "(355.6, 0.9, 30.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.3, 0.0, -2.9)",
+      "rot": "(359.9, 270.9, 274.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.3, 0.0, -1.9)",
+      "rot": "(0.1, 90.9, 265.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(1.7, -0.2, -3.0)",
+      "rot": "(74.0, 286.3, 16.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(1.4, 0.1, -3.1)",
+      "rot": "(355.6, 0.9, 30.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-1.2, 0.5, -0.9)",
+      "rot": "(2.1, 248.2, 236.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-1.8, 0.3, -0.8)",
+      "rot": "(2.1, 248.2, 58.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-1.7, 0.6, -1.0)",
+      "rot": "(306.4, 161.1, 266.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-1.7, 0.4, -1.2)",
+      "rot": "(346.1, 158.8, 267.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.0, 0.5, -1.5)",
+      "rot": "(306.4, 161.1, 86.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-1.9, -0.1, -0.5)",
+      "rot": "(53.6, 341.1, 93.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-3.1, 0.2, -1.3)",
+      "rot": "(2.1, 248.2, 273.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-2.0, 0.2, -0.4)",
+      "rot": "(13.9, 338.8, 92.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-1.8, 0.7, -0.8)",
+      "rot": "(274.3, 308.7, 119.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-2.0, 0.4, -0.4)",
+      "rot": "(334.3, 337.2, 92.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.2, 0.4, -1.0)",
+      "rot": "(334.3, 337.2, 272.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.2, 0.1, -0.9)",
+      "rot": "(13.9, 338.8, 272.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.0, 0.3, -1.7)",
+      "rot": "(346.1, 158.8, 87.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.0, 0.0, -1.7)",
+      "rot": "(25.7, 157.2, 87.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-3.2, 0.2, -1.3)",
+      "rot": "(2.1, 248.2, 231.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-1.7, 0.1, -1.1)",
+      "rot": "(25.7, 157.2, 267.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-1.7, 0.4, -0.8)",
+      "rot": "(2.1, 248.2, 317.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.1, 0.6, -1.3)",
+      "rot": "(274.3, 308.7, 299.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-2.4, 0.3, -1.1)",
+      "rot": "(2.1, 248.2, 317.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-3.1, 0.3, -1.4)",
+      "rot": "(2.1, 248.2, 317.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-3.1, 0.2, -1.4)",
+      "rot": "(2.1, 248.2, 58.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-1.8, -0.2, -0.8)",
+      "rot": "(85.7, 128.7, 240.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-2.4, 0.2, -1.1)",
+      "rot": "(2.1, 248.2, 99.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-3.1, 0.2, -1.3)",
+      "rot": "(2.1, 248.2, 99.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-1.8, 0.3, -0.8)",
+      "rot": "(2.1, 248.2, 99.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-2.0, 0.2, -0.9)",
+      "rot": "(85.7, 128.7, 60.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-2.0, 0.2, -0.9)",
+      "rot": "(356.5, 158.4, 87.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-1.2, 0.1, -0.9)",
+      "rot": "(2.1, 248.2, 296.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-1.4, 0.4, -0.3)",
+      "rot": "(2.1, 248.2, 296.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-1.3, 0.6, -0.6)",
+      "rot": "(2.1, 248.2, 356.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-1.4, 0.1, -0.3)",
+      "rot": "(2.1, 248.2, 236.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-1.3, -0.1, -0.6)",
+      "rot": "(2.1, 248.2, 356.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.1, -0.2, -1.3)",
+      "rot": "(85.7, 128.7, 60.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-3.2, -0.1, -1.1)",
+      "rot": "(53.6, 341.1, 273.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-2.4, 0.3, -1.1)",
+      "rot": "(2.1, 248.2, 58.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(-2.239, -1.2, -1.06)",
+      "rot": "(0.0, 338.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(1.889, -1.2, 1.112)",
+      "rot": "(0.0, 338.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(1.149, -1.2, -2.35)",
+      "rot": "(0.0, 270.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(-2.523, -1.2, 2.35)",
+      "rot": "(0.0, 212.0, 0.0)"
+    }
+  ],
+  "debris_2": [
+    {
+      "prefab": "assets/prefabs/deployable/frankensteintable/frankensteintable.deployed.prefab",
+      "pos": "(0.0, 1.7, 0.6)",
+      "rot": "(2.7, 96.5, 82.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(0.2, 2.6, 0.2)",
+      "rot": "(2.7, 96.5, 352.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.0, 1.7, 1.1)",
+      "rot": "(2.7, 96.5, 352.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.5, 1.6, 0.6)",
+      "rot": "(351.5, 345.2, 0.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.5, 1.7, 0.7)",
+      "rot": "(8.2, 152.7, 177.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/gates/rfreceiver/rfreceiver.prefab",
+      "pos": "(0.0, 2.6, 1.2)",
+      "rot": "(81.5, 347.8, 341.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(0.8, 2.5, 0.6)",
+      "rot": "(81.5, 347.8, 314.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.5, 1.6, 0.0)",
+      "rot": "(353.6, 28.5, 174.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(0.7, 0.7, 0.8)",
+      "rot": "(81.5, 347.8, 314.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/app/smartalarm/smartalarm.prefab",
+      "pos": "(0.1, 1.0, 1.6)",
+      "rot": "(51.3, 287.0, 282.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(0.7, 0.6, 0.2)",
+      "rot": "(81.5, 347.8, 261.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(0.5, -0.7, 1.3)",
+      "rot": "(8.3, 156.5, 268.3)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(0.2, -0.7, 1.5)",
+      "rot": "(357.7, 273.4, 278.2)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(0.7, -0.8, 0.9)",
+      "rot": "(8.3, 154.5, 268.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.2, -0.4, 0.8)",
+      "rot": "(278.5, 167.8, 259.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.2, -0.4, 0.5)",
+      "rot": "(278.5, 167.8, 319.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(0.4, -0.9, 0.0)",
+      "rot": "(354.3, 36.2, 263.7)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(0.7, -0.8, 0.5)",
+      "rot": "(354.8, 40.1, 263.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.4, 1.5, -0.1)",
+      "rot": "(354.3, 35.9, 353.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(0.7, 2.4, -0.1)",
+      "rot": "(81.5, 347.8, 261.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(0.1, 1.8, -1.6)",
+      "rot": "(305.9, 27.0, 176.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(0.0, 1.7, -1.5)",
+      "rot": "(54.1, 207.0, 66.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(1.1, -0.1, -1.1)",
+      "rot": "(77.2, 55.8, 333.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(1.4, 0.3, -1.1)",
+      "rot": "(5.7, 171.7, 34.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.7, -0.1, -2.2)",
+      "rot": "(356.1, 261.3, 275.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(2.1, -0.3, -2.1)",
+      "rot": "(70.0, 277.5, 16.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(1.6, 0.1, -2.3)",
+      "rot": "(5.7, 171.7, 34.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(1.6, 0.0, -1.2)",
+      "rot": "(3.9, 81.3, 264.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.6, 1.6, 0.8)",
+      "rot": "(354.9, 40.9, 353.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/waterpump/water.pump.deployed.prefab",
+      "pos": "(0.0, 3.7, 0.1)",
+      "rot": "(352.0, 6.9, 177.2)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-0.5, 2.6, 0.2)",
+      "rot": "(357.3, 276.5, 8.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.0, 1.8, 1.1)",
+      "rot": "(357.3, 276.5, 188.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-0.9, 2.6, 0.8)",
+      "rot": "(278.5, 167.8, 352.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-1.0, 2.5, 0.1)",
+      "rot": "(278.5, 167.8, 298.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-1.0, 0.7, 0.3)",
+      "rot": "(278.5, 167.8, 298.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.6, 1.7, 0.6)",
+      "rot": "(5.5, 117.9, 173.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-0.9, 0.8, 1.0)",
+      "rot": "(278.5, 167.8, 352.3)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-0.3, -0.7, 1.6)",
+      "rot": "(357.0, 278.7, 277.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-0.1, -0.3, 1.0)",
+      "rot": "(278.5, 167.8, 18.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-0.4, -0.3, 0.9)",
+      "rot": "(278.5, 167.8, 319.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-0.1, 0.2, 0.6)",
+      "rot": "(353.2, 310.4, 185.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-0.4, -0.4, 0.5)",
+      "rot": "(278.5, 167.8, 259.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(-0.2, -0.4, 0.3)",
+      "rot": "(278.5, 167.8, 18.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.8, 1.6, 0.2)",
+      "rot": "(351.5, 345.2, 0.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.7, 1.7, 0.0)",
+      "rot": "(351.8, 332.7, 182.2)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-0.9, -0.7, 1.0)",
+      "rot": "(5.5, 217.8, 276.5)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-0.6, -0.7, 1.4)",
+      "rot": "(5.7, 215.8, 276.3)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-1.0, -0.8, 0.6)",
+      "rot": "(8.2, 153.7, 267.9)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-0.8, -0.8, 0.2)",
+      "rot": "(8.2, 153.7, 267.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.2, 1.6, -0.3)",
+      "rot": "(357.3, 276.5, 188.0)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(0.0, -0.9, -0.1)",
+      "rot": "(2.7, 96.4, 262.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-1.3, 0.5, -2.6)",
+      "rot": "(54.1, 207.0, 66.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-0.5, 0.2, -2.5)",
+      "rot": "(54.1, 207.0, 66.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-0.8, 2.0, -1.6)",
+      "rot": "(54.1, 207.0, 66.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.2, 1.5, -0.3)",
+      "rot": "(2.7, 96.5, 352.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-0.7, 2.1, -1.6)",
+      "rot": "(305.9, 27.0, 176.1)"
+    },
+    {
+      "prefab": "assets/prefabs/voiceaudio/hornspeaker/connectedspeaker.deployed.prefab",
+      "pos": "(-0.5, -0.8, -0.1)",
+      "rot": "(2.7, 96.4, 262.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-0.5, 0.2, -2.6)",
+      "rot": "(305.9, 27.0, 176.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-1.3, 0.5, -2.6)",
+      "rot": "(305.9, 27.0, 175.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(1.659, -1.2, -1.768)",
+      "rot": "(0.0, 82.0, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(-0.072, -1.2, 0.323)",
+      "rot": "(0.0, 31.6, 0.0)"
+    }
+  ],
+  "debris_3": [
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.0, 2.0, 0.4)",
+      "rot": "(71.5, 244.8, 296.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.3, 1.9, 0.5)",
+      "rot": "(71.5, 244.8, 56.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.6, 1.9, 0.3)",
+      "rot": "(71.5, 244.8, 356.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(0.1, 1.2, 0.0)",
+      "rot": "(15.3, 100.1, 10.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(0.1, 1.2, 0.0)",
+      "rot": "(10.2, 7.5, 344.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.2, 1.5, 0.1)",
+      "rot": "(71.5, 244.8, 158.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-0.1, 0.9, 0.0)",
+      "rot": "(71.5, 244.8, 290.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 0.8, 0.0)",
+      "rot": "(71.5, 244.8, 158.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.1, 1.5, 0.1)",
+      "rot": "(71.5, 244.8, 290.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-0.3, 0.1, -0.1)",
+      "rot": "(71.5, 244.8, 158.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/waterpump/water.pump.deployed.prefab",
+      "pos": "(1.8, 0.8, 1.0)",
+      "rot": "(357.9, 148.8, 174.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(2.2, -0.4, 1.3)",
+      "rot": "(354.3, 58.6, 2.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(1.7, -0.4, 1.0)",
+      "rot": "(5.7, 238.6, 357.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.2, 1.4, 0.5)",
+      "rot": "(10.2, 7.5, 164.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.2, 1.5, 0.1)",
+      "rot": "(71.5, 244.8, 117.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 0.8, 0.0)",
+      "rot": "(71.5, 244.8, 117.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.5, 1.3, 0.2)",
+      "rot": "(18.4, 69.7, 181.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.2, 0.1, 0.3)",
+      "rot": "(10.2, 7.5, 344.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.1, 0.0, 0.0)",
+      "rot": "(18.4, 69.7, 1.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.0, 2.1, 0.0)",
+      "rot": "(71.5, 244.8, 356.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.1, 1.5, 0.1)",
+      "rot": "(71.5, 244.8, 332.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-0.1, 0.9, 0.0)",
+      "rot": "(71.5, 244.8, 332.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-1.3, 0.8, 1.5)",
+      "rot": "(60.0, 141.6, 292.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-0.3, 0.1, -0.1)",
+      "rot": "(71.5, 244.8, 332.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.2, 1.5, 0.0)",
+      "rot": "(71.5, 244.8, 17.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.3, 1.6, 0.2)",
+      "rot": "(346.9, 290.6, 166.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.1, 1.5, 0.4)",
+      "rot": "(358.1, 329.1, 161.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.7, 0.2, 0.0)",
+      "rot": "(346.9, 290.6, 346.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.5, 0.2, 0.2)",
+      "rot": "(358.1, 329.1, 341.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-2.4, 0.5, 1.6)",
+      "rot": "(357.4, 24.8, 297.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-0.3, 0.1, -0.1)",
+      "rot": "(71.5, 244.8, 290.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-2.5, 0.3, 1.2)",
+      "rot": "(57.4, 80.6, 59.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-1.6, 0.9, 1.2)",
+      "rot": "(2.6, 204.8, 242.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-1.5, 1.2, 1.3)",
+      "rot": "(27.5, 296.1, 33.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-2.5, 0.6, 1.8)",
+      "rot": "(27.5, 296.1, 33.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-0.2, 0.1, -0.1)",
+      "rot": "(71.5, 244.8, 117.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(0.0, 0.8, -0.1)",
+      "rot": "(71.5, 244.8, 17.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.6, 1.9, -0.1)",
+      "rot": "(71.5, 244.8, 296.6)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/dropbox/dropbox.deployed.prefab",
+      "pos": "(0.3, 2.0, -0.2)",
+      "rot": "(71.5, 244.8, 56.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.1, 1.5, -0.3)",
+      "rot": "(349.8, 187.5, 195.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.3, 1.5, -0.3)",
+      "rot": "(1.9, 149.1, 198.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.3, 0.2, -0.5)",
+      "rot": "(349.8, 187.5, 15.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.5, 1.4, -0.1)",
+      "rot": "(13.1, 110.6, 193.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.1, 0.1, -0.5)",
+      "rot": "(1.9, 149.1, 18.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.1, 0.1, -0.3)",
+      "rot": "(13.1, 110.6, 13.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.2, 1.6, -0.1)",
+      "rot": "(341.6, 249.7, 178.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.6, 0.3, -0.3)",
+      "rot": "(341.6, 249.7, 358.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/bbq/bbq.deployed.prefab",
+      "pos": "(-0.2, 0.1, -0.2)",
+      "rot": "(71.5, 244.8, 17.4)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(-0.072, -1.2, 0.323)",
+      "rot": "(0.0, 31.6, 0.0)"
+    }
+  ],
+  "debris_4": [
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/waterpump/water.pump.deployed.prefab",
+      "pos": "(1.8, 0.8, 1.0)",
+      "rot": "(357.9, 148.8, 174.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(2.2, -0.4, 1.3)",
+      "rot": "(354.3, 58.6, 2.1)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(3.3, -0.3, 0.8)",
+      "rot": "(70.0, 103.5, 16.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(0.3, 0.0, 0.0)",
+      "rot": "(3.9, 214.1, 264.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(-0.5, -0.1, 0.6)",
+      "rot": "(356.1, 34.1, 275.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(1.7, -0.4, 1.0)",
+      "rot": "(5.7, 238.6, 357.9)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(3.9, 0.1, 0.8)",
+      "rot": "(5.7, 357.7, 34.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(3.8, 0.0, -0.2)",
+      "rot": "(3.9, 267.3, 264.3)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/large/large.rechargable.battery.deployed.prefab",
+      "pos": "(3.7, -0.1, 0.8)",
+      "rot": "(356.1, 87.3, 275.7)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(-0.8, -0.3, 0.3)",
+      "rot": "(70.0, 50.3, 16.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(-0.5, 0.1, 0.7)",
+      "rot": "(5.7, 304.5, 34.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(3.9, 0.3, -0.3)",
+      "rot": "(5.7, 357.7, 34.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(4.2, -0.1, -0.3)",
+      "rot": "(77.2, 241.8, 333.5)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/generators/solar_panels_roof/solarpanel.large.deployed.prefab",
+      "pos": "(0.5, 0.3, 0.1)",
+      "rot": "(5.7, 304.5, 34.8)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/playerioents/batteries/medium/medium.rechargable.battery.deployed.prefab",
+      "pos": "(0.6, -0.1, 0.3)",
+      "rot": "(77.2, 188.6, 333.5)"
+	},
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(0, -1.2, 0.277)",
+      "rot": "(0.0, 32, 0.0)"
+    },
+    {
+      "prefab": "assets/prefabs/deployable/barricades/barricade.concrete.prefab",
+      "pos": "(3.9, -1.2, 0.277)",
+      "rot": "(0.0, 85, 0.0)"
+    }
+  ]
+}

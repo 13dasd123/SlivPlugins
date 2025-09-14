@@ -1,0 +1,487 @@
+{
+  "Setting up ship containers": {
+    "Setting the probability of loot": [
+      {
+        "Prefab": "assets/prefabs/deployable/chinooklockedcrate/codelockedhackablecrate.prefab",
+        "Probability [0 - 100]": 10.0
+      },
+      {
+        "Prefab": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+        "Probability [0 - 100]": 25.0
+      },
+      {
+        "Prefab": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+        "Probability [0 - 100]": 25.0
+      },
+      {
+        "Prefab": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+        "Probability [0 - 100]": 25.0
+      }
+    ],
+    "Positions for spawn containers": [
+      {
+        "Position": "(-10.56228, 9.090096, -29.16184)",
+        "Rotation": "(9.6, 4.7, 97.3)"
+      },
+      {
+        "Position": "(-26.41551, 3.280304, -27.69315)",
+        "Rotation": "(0.0, 344.1, 305.7)"
+      },
+      {
+        "Position": "(-4.723769, 18.97334, -14.41897)",
+        "Rotation": "(10.8, 272.1, 15.0)"
+      },
+      {
+        "Position": "(-15.90646, 0.1887207, -7.763544)",
+        "Rotation": "(43.1, 261.1, 353.9)"
+      },
+      {
+        "Position": "(-39.58838, 10.65328, -5.545856)",
+        "Rotation": "(336.7, 272.2, 6.5)"
+      },
+      {
+        "Position": "(-5.281831, 22.70274, 3.336432)",
+        "Rotation": "(17.2, 183.5, 44.6)"
+      },
+      {
+        "Position": "(-24.96616, 4.447044, 9.644626)",
+        "Rotation": "(14.9, 298.9, 10.8)"
+      },
+      {
+        "Position": "(-13.59987, 20.11896, 9.670969)",
+        "Rotation": "(10.5, 263.3, 8.4)"
+      },
+      {
+        "Position": "(-39.5805, -0.7370224, 18.78249)",
+        "Rotation": "(17.4, 225.7, 32.4)"
+      },
+      {
+        "Position": "(2.313966, 19.06651, 22.10108)",
+        "Rotation": "(347.3, 359.1, 322.1)"
+      },
+      {
+        "Position": "(-4.002162, 25.34236, 29.73797)",
+        "Rotation": "(349.6, 359.5, 10.7)"
+      },
+      {
+        "Position": "(-20.06459, 12.16292, 35.1388)",
+        "Rotation": "(64.7, 282.0, 267.3)"
+      },
+      {
+        "Position": "(-0.5423859, 27.8713, 65.49467)",
+        "Rotation": "(286.4, 262.7, 356.4)"
+      }
+    ]
+  },
+  "Setting up resources": {
+    "Setting the probability of spawning resources": [
+      {
+        "Prefab": "assets/bundled/prefabs/autospawn/resource/ores/sulfur-ore.prefab",
+        "Probability [0 - 100]": 25.0
+      },
+      {
+        "Prefab": "assets/bundled/prefabs/autospawn/resource/ores/metal-ore.prefab",
+        "Probability [0 - 100]": 40.0
+      },
+      {
+        "Prefab": "assets/bundled/prefabs/autospawn/resource/ores/stone-ore.prefab",
+        "Probability [0 - 100]": 35.0
+      }
+    ],
+    "Positions for spawn resources": []
+  },
+  "Crate locations": [
+    {
+      "Prefab": "assets/prefabs/deployable/chinooklockedcrate/codelockedhackablecrate.prefab",
+      "Locations": [
+        {
+          "Position": "(-0.535, 17.637, 53.630)",
+          "Rotation": "(349.973, 2.033, 10.372)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_underwater_basic.prefab",
+      "Locations": [
+        {
+          "Position": "(-17.77231, 6.17926, -80.36176)",
+          "Rotation": "(5.1, 235.9, 3.9)"
+        },
+        {
+          "Position": "(-14.19398, 8.924255, -79.78621)",
+          "Rotation": "(5.1, 235.9, 3.9)"
+        },
+        {
+          "Position": "(-22.47664, 4.505257, -77.62583)",
+          "Rotation": "(357.3, 313.4, 5.9)"
+        },
+        {
+          "Position": "(-54.03072, 15.19542, -55.70771)",
+          "Rotation": "(5.4, 11.3, 355.6)"
+        },
+        {
+          "Position": "(-54.56487, 13.45107, -51.70234)",
+          "Rotation": "(356.8, 293.8, 353.8)"
+        },
+        {
+          "Position": "(42.52753, -0.5146942, -22.50485)",
+          "Rotation": "(58.1, 172.1, 72.3)"
+        },
+        {
+          "Position": "(41.68661, 1.959824, -19.91785)",
+          "Rotation": "(80.8, 99.7, 2.4)"
+        },
+        {
+          "Position": "(-42.31111, 3.767998, -10.37344)",
+          "Rotation": "(357.0, 84.4, 0.3)"
+        },
+        {
+          "Position": "(-52.40511, 3.953003, 6.321566)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(41.97998, 3.366211, 8.913408)",
+          "Rotation": "(0.0, 309.0, 0.0)"
+        },
+        {
+          "Position": "(-46.00111, 3.723999, 8.936565)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(31.94998, 3.366211, 12.37341)",
+          "Rotation": "(0.0, 11.0, 0.0)"
+        },
+        {
+          "Position": "(53.78999, 3.366211, 14.54341)",
+          "Rotation": "(0.0, 252.0, 0.0)"
+        },
+        {
+          "Position": "(47.94998, 3.366211, 17.29341)",
+          "Rotation": "(0.0, 332.0, 0.0)"
+        },
+        {
+          "Position": "(56.71998, 3.366211, 20.41341)",
+          "Rotation": "(0.0, 195.0, 0.0)"
+        },
+        {
+          "Position": "(60.23499, 3.366211, 21.51941)",
+          "Rotation": "(0.0, 278.0, 0.0)"
+        },
+        {
+          "Position": "(-6.253295, 23.88795, 60.41957)",
+          "Rotation": "(359.4, 136.0, 345.6)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_underwater_advanced.prefab",
+      "Locations": [
+        {
+          "Position": "(-9.147007, 3.117851, -58.41416)",
+          "Rotation": "(7.8, 170.7, 347.9)"
+        },
+        {
+          "Position": "(-58.02792, 8.826355, -43.99413)",
+          "Rotation": "(5.4, 11.3, 355.6)"
+        },
+        {
+          "Position": "(2.686339, 7.126152, -30.10225)",
+          "Rotation": "(350.1, 1.1, 10.5)"
+        },
+        {
+          "Position": "(6.956167, 8.452972, -27.12238)",
+          "Rotation": "(350.2, 0.9, 10.6)"
+        },
+        {
+          "Position": "(39.55697, 15.21333, -19.00417)",
+          "Rotation": "(55.8, 183.0, 73.4)"
+        },
+        {
+          "Position": "(47.73912, 12.21896, -17.04364)",
+          "Rotation": "(0.0, 69.0, 0.0)"
+        },
+        {
+          "Position": "(-8.403169, 10.04887, -0.4019128)",
+          "Rotation": "(9.9, 181.1, 349.5)"
+        },
+        {
+          "Position": "(-8.761536, 13.83686, 22.27124)",
+          "Rotation": "(3.0, 306.6, 14.1)"
+        },
+        {
+          "Position": "(8.876586, 20.13064, 39.359)",
+          "Rotation": "(349.6, 92.7, 350.0)"
+        },
+        {
+          "Position": "(-29.0369, 13.36649, 51.03406)",
+          "Rotation": "(0.0, 69.0, 0.0)"
+        },
+        {
+          "Position": "(-7.666634, 19.40545, 53.77153)",
+          "Rotation": "(3.0, 306.6, 14.1)"
+        },
+        {
+          "Position": "(-4.706116, 26.36684, 73.24469)",
+          "Rotation": "(353.3, 111.3, 347.2)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/autospawn/resource/loot/loot-barrel-1.prefab",
+      "Locations": [
+        {
+          "Position": "(-56.73511, -0.01831055, -54.53659)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-51.34362, 2.409317, -53.64368)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-52.87635, 1.258621, -50.5599)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/autospawn/resource/loot/loot-barrel-2.prefab",
+      "Locations": [
+        {
+          "Position": "(-52.17095, 1.258621, -53.6145)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-52.16847, 2.265396, -51.45967)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_normal_2.prefab",
+      "Locations": [
+        {
+          "Position": "(-54.64608, -0.01831055, -53.53635)",
+          "Rotation": "(0.0, 335.0, 0.0)"
+        },
+        {
+          "Position": "(2.055237, -0.01831055, 52.31415)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+      "Locations": [
+        {
+          "Position": "(-52.24188, 1.118622, -52.58879)",
+          "Rotation": "(0.0, 30.4, 0.0)"
+        },
+        {
+          "Position": "(-1.649319, -0.01831055, 44.49707)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-0.1432002, 19.11069, 52.84218)",
+          "Rotation": "(350.0, 2.0, 10.4)"
+        },
+        {
+          "Position": "(0.2923808, 18.69428, 54.77166)",
+          "Rotation": "(353.6, 112.4, 347.1)"
+        },
+        {
+          "Position": "(0.4193238, 18.03321, 54.88412)",
+          "Rotation": "(353.6, 112.4, 347.1)"
+        },
+        {
+          "Position": "(-0.7281002, 17.83257, 54.99994)",
+          "Rotation": "(349.6, 92.8, 350.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+      "Locations": [
+        {
+          "Position": "(-56.83548, -0.01831055, -52.16217)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        },
+        {
+          "Position": "(-6.009076, -0.01831055, 53.04052)",
+          "Rotation": "(0.0, 80.6, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal_2.prefab",
+      "Locations": [
+        {
+          "Position": "(-7.136952, 32.56767, -51.30106)",
+          "Rotation": "(2.3, 309.5, 14.2)"
+        },
+        {
+          "Position": "(4.587262, 10.1151, -50.95129)",
+          "Rotation": "(7.8, 170.7, 347.9)"
+        },
+        {
+          "Position": "(-9.000672, 4.498146, -35.81175)",
+          "Rotation": "(13.9, 212.7, 356.1)"
+        },
+        {
+          "Position": "(6.252549, 7.584053, -35.66047)",
+          "Rotation": "(13.9, 212.7, 356.1)"
+        },
+        {
+          "Position": "(6.385103, 6.89373, -35.54307)",
+          "Rotation": "(13.9, 212.7, 356.1)"
+        },
+        {
+          "Position": "(-8.38778, 4.278465, -34.24056)",
+          "Rotation": "(12.4, 197.3, 352.6)"
+        },
+        {
+          "Position": "(6.510686, 17.15424, 18.45137)",
+          "Rotation": "(9.0, 176.6, 348.7)"
+        },
+        {
+          "Position": "(-1.445517, 17.73678, 18.78669)",
+          "Rotation": "(354.0, 342.8, 13.1)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/underwater_labs/crate_normal.prefab",
+      "Locations": [
+        {
+          "Position": "(-1.51985, 12.06741, -50.78812)",
+          "Rotation": "(13.7, 210.1, 355.5)"
+        },
+        {
+          "Position": "(-15.63014, 23.15018, -42.83553)",
+          "Rotation": "(2.3, 309.5, 14.2)"
+        },
+        {
+          "Position": "(4.926277, 6.710732, -34.9719)",
+          "Rotation": "(9.9, 275.6, 10.5)"
+        },
+        {
+          "Position": "(-9.360039, 4.056808, -34.44593)",
+          "Rotation": "(14.4, 232.1, 0.9)"
+        },
+        {
+          "Position": "(-0.5461967, 14.26666, -2.628056)",
+          "Rotation": "(9.0, 280.2, 11.3)"
+        },
+        {
+          "Position": "(4.502296, 13.49762, -0.7774361)",
+          "Rotation": "(356.7, 331.4, 14.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/underwater_labs/crate_elite.prefab",
+      "Locations": [
+        {
+          "Position": "(4.495179, 26.73702, -44.4691)",
+          "Rotation": "(8.2, 284.4, 11.9)"
+        },
+        {
+          "Position": "(5.320724, 6.582794, -36.16932)",
+          "Rotation": "(10.3, 183.8, 349.9)"
+        },
+        {
+          "Position": "(-8.747864, 3.962212, -35.69318)",
+          "Rotation": "(8.3, 173.0, 348.2)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/underwater_labs/crate_ammunition.prefab",
+      "Locations": [
+        {
+          "Position": "(-2.732095, 4.699928, -7.687585)",
+          "Rotation": "(17.3, 323.1, 33.2)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_normal_2_medical.prefab",
+      "Locations": [
+        {
+          "Position": "(1.544765, -0.01831055, 47.12188)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        }
+      ]
+    },
+    {
+      "Prefab": "assets/bundled/prefabs/radtown/crate_normal_2_food.prefab",
+      "Locations": [
+        {
+          "Position": "(-5.413147, -0.01831055, 48.38635)",
+          "Rotation": "(0.0, 0.0, 0.0)"
+        }
+      ]
+    }
+  ],
+  "Settings for Card Doors": [
+    {
+      "Door prefab": "assets/prefabs/building/wall.frame.garagedoor/wall.frame.garagedoor.prefab",
+      "Door skin": 1788350229,
+      "Card type (0 - green, 1 - blue, 2 - red)": 2,
+      "Door locations": [
+        {
+          "Position": "(6.761, 22.327, 54.884)",
+          "Rotation": "(349.546, 92.471, 350.059)"
+        },
+        {
+          "Position": "(-7.922, 19.615, 55.518)",
+          "Rotation": "(349.546, 92.471, 350.059)"
+        }
+      ],
+      "Card reader locations": [
+        {
+          "Position": "(-9.017, 19.398, 55.475)",
+          "Rotation": "(9.775, 180.649, 349.390)"
+        },
+        {
+          "Position": "(7.862, 22.515, 54.747)",
+          "Rotation": "(9.775, 180.649, 349.390)"
+        }
+      ]
+    },
+    {
+      "Door prefab": "assets/prefabs/building/wall.frame.garagedoor/wall.frame.garagedoor.prefab",
+      "Door skin": 1788350229,
+      "Card type (0 - green, 1 - blue, 2 - red)": 1,
+      "Door locations": [
+        {
+          "Position": "(5.754, 7.023, -33.9449)",
+          "Rotation": "(10.454, 272.471, 9.941)"
+        }
+      ],
+      "Card reader locations": [
+        {
+          "Position": "(6.846, 7.230, -33.960)",
+          "Rotation": "(350.226, 0.649, 10.610)"
+        }
+      ]
+    },
+    {
+      "Door prefab": "assets/prefabs/building/wall.frame.garagedoor/wall.frame.garagedoor.prefab",
+      "Door skin": 1788350229,
+      "Card type (0 - green, 1 - blue, 2 - red)": 1,
+      "Door locations": [
+        {
+          "Position": "(-8.961, 4.305, -33.309)",
+          "Rotation": "(10.454, 272.471, 9.941)"
+        }
+      ],
+      "Card reader locations": [
+        {
+          "Position": "(-9.994, 4.120, -33.233)",
+          "Rotation": "(350.226, 0.649, 10.610)"
+        }
+      ]
+    }
+  ],
+  "Setting up doors for a raid": []
+}

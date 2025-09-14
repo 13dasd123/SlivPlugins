@@ -1,0 +1,22 @@
+{
+  "FILE_NOT_EXISTS": "Le fichier n'existe pas !",
+  "FILE_BROKEN": "Une erreur s'est produite lors du collage de la base en raison d'une erreur dans le fichier.",
+  "NO_ACCESS": "Vous n'avez pas la permission d'utiliser cette commande",
+  "SYNTAX_PASTEBACK": "Syntaxe : /pasteback <Nom du fichier cible> <valeurs des options>\nheight XX - Ajuste la hauteur\nvending - Informations et ventes dans la machine de distribution\nstability <true/false> - Désactive ou non la stabilitée\ndeployables <true/false> - Copie les déployables\nauth <true/false> - Que ce soit pour copier ou non les listes blanches de verrou et d'armoire\nposition <x,y,z> - Remplacer la position\nrotation <X> - Remplacer la rotation",
+  "SYNTAX_PASTE_OR_PASTEBACK": "Syntaxe : /paste ou /pasteback <Nom du fichier cible> <valeurs des options>\nhauteur XX - Ajuster la hauteur\nautoheight true/false - définit la meilleure hauteur, en faisant attention aux pentes raides\nblockcollision XX - bloque toute la pâte si quelque chose avec le nouveau bâtiment entre en collision avec quelque chose\ndéployables true/false - false pour supprimer les déployables\ninventaires true/false - false pour ignorer les inventaires\nvending - Informations et ventes en distributeur automatique\nStability <true/false> - Désactive ou non la stabilité du bâtiment\nposition <x,y,z> - Remplacer la position\nrotation <X> - Remplacer la rotation",
+  "PASTEBACK_SUCCESS": "Vous avez réussi à placer la structure",
+  "PASTE_SUCCESS": "Vous avez collé la structure avec succès",
+  "SYNTAX_COPY": "Syntaxe : /copy <Nom du fichier cible> <valeurs des options>\nradius XX (par défaut 3) - Le rayon dans lequel rechercher l'objet suivant (effectue cette recherche à partir de tous les autres objets)\nmethod proximity/building (proximity par défaut) - building ne copie que les objets qui font partie du bâtiment, proximity copie tout (à l'intérieur du rayon)\ndeployables true/false (sauvegarde les inventaires ou non) - S'il faut sauvegarder les inventaires des objets trouvés avec les inventaires.",
+  "NO_ENTITY_RAY": "Impossible de ramener quelque chose de valide devant vous",
+  "COPY_SUCCESS": "La structure a été copiée avec succès en {0}",
+  "NO_PASTED_STRUCTURE": "Vous devez coller la structure avant de pouvoir l'annuler",
+  "UNDO_SUCCESS": "Vous avez annulé ce que vous avez collé avec succès",
+  "NOT_FOUND_PLAYER": "Impossible de trouver le joueur",
+  "SYNTAX_BOOL": "L'option {0} doit être réglé sur true ou false",
+  "SYNTAX_FLOAT": "L'option {0} doit être une décimale",
+  "SYNTAX_HEIGHT": "La hauteur de l'option doit être un nombre",
+  "SYNTAX_BLOCKCOLLISION": "L'option blockcollision doit être un nombre, 0 désactivera l'option",
+  "SYNTAX_RADIUS": "Le rayon d'option doit être un nombre",
+  "BLOCKING_PASTE": "Quelque chose bloque le coller",
+  "AVAILABLE_STRUCTURES": "<color=orange>Structures disponibles :</color>"
+}

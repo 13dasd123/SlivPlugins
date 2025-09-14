@@ -1,0 +1,43 @@
+{
+  "C4": {
+    "PrimaryWeapon": {
+      "AmmoTypeShortName": "explosive.timed",
+      "AmmoPrefabPath": "assets/prefabs/tools/c4/explosive.timed.deployed.prefab",
+      "MuzzleEffect": "",
+      "ProjectileType": 0,
+      "WeaponSpeed": 0.0,
+      "FireRate": 0.5,
+      "MinBlastRadius": 0.0,
+      "MaxBlastRadius": 4.0,
+      "CoolDownDecay: Speed at which the cooldown is decreased in seconds": 0.0,
+      "Min Detonation Time for Timed Explosives": 0.0,
+      "Max Detonation Time for Timed Explosives": 0.0,
+      "Air2Air: Angle Modifier for Rockets (Set to Override Default 30)": 0.0,
+      "TargetLocker: Time Before Losing the Lock": 0.0,
+      "TargetLocker: Time Required Before Locking Target": 0.0,
+      "RequiresAmmo": true,
+      "ClearAATargetOnFire": true,
+      "ShotsBeforeCoolDown": 0,
+      "BarrelConfiguration": 2,
+      "DamageTypes": [
+        {
+          "type": 16,
+          "amount": 550.0
+        }
+      ]
+    },
+    "SecondaryWeapon": null,
+    "DisplayShortName": "C4",
+    "DisplayFullName": "C4",
+    "WeaponPermission": "MinicopterCombat.C4",
+    "FlareShortName": "flare",
+    "HudConfiguration": 2,
+    "FlareFireRate": 1.0,
+    "FlareCooldownDecay": 3.0,
+    "FlaresBeforeCooldown": 6,
+    "TargetLocker/Air2Air: % Chance to Lose Lock [0-100]": 10.0,
+    "UnlimitedFlares": false,
+    "FlaresEnabled": true,
+    "Enabled": true
+  }
+}

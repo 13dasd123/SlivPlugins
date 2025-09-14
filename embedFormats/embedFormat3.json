@@ -1,0 +1,36 @@
+{
+    "HOW TO USE FORMAT": "To use this format, copy lines 4 - 35 and replace them in the config for lines 11 - 42",
+
+    "EMBED_FORMAT": {
+        "COLOR": "#75a9e1",
+        "AUTHOR": {
+            "TEXT": "{serverName}",
+            "IMAGE": "https://cdn.discordapp.com/attachments/714902223930392669/812202211043049533/ChristmasMania.png",
+            "URL": "https://rustmania.net/"
+        },
+        "DESCRIPTION": "**Player info**\n> {username} - [{steamID}](https://steamcommunity.com/profiles/{steamID}/)\n**Ban Info** > Ban date: {banDate}\n> Expires: {expiresDate}\n**Links**\n> Profile: [{steamID}](https://steamcommunity.com/profiles/{steamID}/)\n> BattleMetrics: [here](https://www.battlemetrics.com/rcon/players?filter%5Bsearch%5D={steamID}})",
+        "SMALL_IMAGE": "{playerLogo}",
+        "LARGE_IMAGE": "",
+        "FOOTER": {
+            "IMAGE": "",
+            "TEXT": "RustMania - Bans",
+            "SET_TIMESTAMP": true
+        }
+    },
+    "STAFF_EMBED_FORMAT": {
+        "COLOR": "#75a9e1",
+        "AUTHOR": {
+            "TEXT": "{serverName}",
+            "IMAGE": "https://cdn.discordapp.com/attachments/714902223930392669/812202211043049533/ChristmasMania.png",
+            "URL": "https://rustmania.net/"
+        },
+        "DESCRIPTION": "**Player info**\n> {username} - [{steamID}](https://steamcommunity.com/profiles/{steamID}/)\n**Ban Info** > Ban date: {banDate}\n> Expires: {expiresDate}\n**Links**\n> Profile: [{steamID}](https://steamcommunity.com/profiles/{steamID}/)\n> BattleMetrics: [here](https://www.battlemetrics.com/rcon/players?filter%5Bsearch%5D={steamID}})\n**Ban note** ```{banNote}```",
+        "SMALL_IMAGE": "{playerLogo}",
+        "LARGE_IMAGE": "",
+        "FOOTER": {
+            "IMAGE": "",
+            "TEXT": "RustMania - Bans",
+            "SET_TIMESTAMP": true
+        }
+    }
+}

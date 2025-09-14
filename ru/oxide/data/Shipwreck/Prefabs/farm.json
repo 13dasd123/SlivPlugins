@@ -1,0 +1,1526 @@
+[
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(9.551178, -0.7616272, -60.71626)",
+    "rotation": "(0.0, 174.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(-0.03575134, 9.198212, -55.95975)",
+    "rotation": "(356.7, 265.0, 88.1)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(18.59076, 3.081879, -55.82522)",
+    "rotation": "(0.0, 124.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-7.677292, 3.286728, -55.6256)",
+    "rotation": "(329.4, 84.6, 301.5)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(6.943176, 12.29678, -54.97612)",
+    "rotation": "(29.9, 272.3, 316.6)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(-11.60756, 3.16333, -54.14581)",
+    "rotation": "(351.2, 69.7, 218.6)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(8.381729, 12.41982, -54.13243)",
+    "rotation": "(39.2, 28.9, 102.3)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-9.01564, -0.2123489, -53.45641)",
+    "rotation": "(16.5, 203.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(17.77419, 11.81008, -52.87388)",
+    "rotation": "(51.0, 234.9, 147.8)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(14.91995, 12.49802, -52.61617)",
+    "rotation": "(339.0, 270.4, 326.9)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(3.398697, -1.77977, -52.35427)",
+    "rotation": "(0.0, 278.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(1.200638, 7.201736, -52.08381)",
+    "rotation": "(25.0, 204.7, 359.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(-5.836395, 10.31539, -51.57555)",
+    "rotation": "(0.3, 265.0, 8.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(23.8437, 8.757034, -50.0238)",
+    "rotation": "(0.0, 106.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(23.30978, 3.900772, -49.62717)",
+    "rotation": "(270.0, 186.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(23.30978, 6.694939, -49.62717)",
+    "rotation": "(270.0, 186.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(23.30978, 1.291, -49.62717)",
+    "rotation": "(270.0, 186.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(8.560242, 12.16528, -49.41476)",
+    "rotation": "(0.0, 146.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(21.77673, 8.757034, -49.41418)",
+    "rotation": "(0.0, 106.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(15.41844, 12.42057, -47.5388)",
+    "rotation": "(338.2, 106.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(21.43275, 0.6293411, -46.84667)",
+    "rotation": "(0.0, 76.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(1.539001, 5.835304, -46.1624)",
+    "rotation": "(0.0, 221.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(22.312, 4.383736, -43.99254)",
+    "rotation": "(20.5, 28.5, 352.3)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-12.68373, 7.133568, -43.88279)",
+    "rotation": "(344.4, 266.6, 224.5)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-0.8098907, 12.269, -42.82477)",
+    "rotation": "(0.0, 322.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(-8.548508, 12.03217, -42.11125)",
+    "rotation": "(357.7, 286.8, 78.7)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(19.51649, 5.800781, -42.07921)",
+    "rotation": "(0.0, 56.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(37.21082, 8.757034, -40.4367)",
+    "rotation": "(0.0, 186.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(37.21082, 6.694939, -40.4367)",
+    "rotation": "(270.0, 96.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(37.21082, 3.900772, -40.4367)",
+    "rotation": "(270.0, 96.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(37.21082, 1.291, -40.4367)",
+    "rotation": "(270.0, 96.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-8.953781, 11.67141, -39.93162)",
+    "rotation": "(306.1, 94.1, 84.9)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(7.542969, 5.835304, -39.33342)",
+    "rotation": "(0.0, 41.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-41.35796, 0.05671692, -39.31229)",
+    "rotation": "(0.0, 195.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(-11.2807, -0.3963394, -38.84423)",
+    "rotation": "(0.0, 241.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-14.25685, 7.198502, -38.76147)",
+    "rotation": "(34.6, 9.7, 42.6)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(37.50883, 8.757034, -37.87183)",
+    "rotation": "(0.0, 186.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-32.84801, 0.05671692, -37.20718)",
+    "rotation": "(0.0, 121.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(-8.558289, 11.73476, -36.90931)",
+    "rotation": "(289.8, 138.3, 216.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(35.14853, -0.2802658, -36.8538)",
+    "rotation": "(0.0, 182.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(45.01437, 1.97377, -36.50809)",
+    "rotation": "(0.0, 133.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(37.71645, 8.757034, -36.08524)",
+    "rotation": "(0.0, 186.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/deployable/tier 3 workbench/workbench3.deployed.prefab",
+    "position": "(-14.15878, 2.288818E-05, -35.5835)",
+    "rotation": "(320.6, 76.7, 8.9)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-39.01808, 0.1939316, -34.2139)",
+    "rotation": "(0.0, 111.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-13.92831, 6.096176, -34.11234)",
+    "rotation": "(0.0, 322.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/divesite/divesite_c.prefab",
+    "position": "(-41.397, 3.141335, -33.93253)",
+    "rotation": "(0.0, 0.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-50.44891, 0.05671692, -31.97047)",
+    "rotation": "(0.0, 244.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(38.25684, 12.68654, -31.43378)",
+    "rotation": "(325.7, 186.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-43.84277, 0.3362427, -30.02413)",
+    "rotation": "(0.0, 291.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-32.68512, 0.05671692, -29.6476)",
+    "rotation": "(0.0, 45.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(-7.647278, 3.56752, -28.91348)",
+    "rotation": "(0.0, 248.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-33.65266, -0.15271, -26.90656)",
+    "rotation": "(0.0, 229.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(36.35007, 13.9771, -26.85063)",
+    "rotation": "(0.0, 218.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-33.8662, 1.527763, -26.65817)",
+    "rotation": "(0.0, 299.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-33.8662, -2.000839, -26.65817)",
+    "rotation": "(0.0, 299.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(36.09317, 15.65757, -26.64738)",
+    "rotation": "(0.0, 288.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(36.09317, 12.12897, -26.64738)",
+    "rotation": "(0.0, 288.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-0.9263611, 11.48016, -26.18745)",
+    "rotation": "(0.0, 146.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(1.178909, 3.56752, -25.50983)",
+    "rotation": "(0.0, 68.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/underwaterlabsdwelling/underwaterlab_dwelling_600_corner_a.prefab",
+    "position": "(14.33168, 2.288818E-05, -23.5072)",
+    "rotation": "(0.0, 248.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/content/vehicles/submarine/submarineduo.entity.prefab",
+    "position": "(16.5005, 0.4357681, -24.45699)",
+    "rotation": "(3.4, 146.5, 0.3)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(42.73438, 11.68581, -24.6899)",
+    "rotation": "(0.0, 198.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-37.57297, 0.05671692, -24.6841)",
+    "rotation": "(0.0, 21.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-47.14992, 0.05671692, -24.6841)",
+    "rotation": "(0.0, 332.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(34.17435, 14.67992, -24.51577)",
+    "rotation": "(0.0, 286.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(34.17435, 12.83179, -24.51577)",
+    "rotation": "(0.0, 310.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/divesite/divesite_b.prefab",
+    "position": "(-22.26936, 7.084167, -19.80739)",
+    "rotation": "(353.3, 41.9, 13.4)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-29.03398, 0.5994492, -24.35683)",
+    "rotation": "(0.0, 231.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-29.03398, -1.081024, -24.35683)",
+    "rotation": "(0.0, 231.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-29.03398, 2.515419, -24.35683)",
+    "rotation": "(356.9, 175.0, 2.5)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-35.34464, 0.5501099, -24.20055)",
+    "rotation": "(0.0, 297.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-35.34464, -1.298019, -24.20055)",
+    "rotation": "(0.0, 321.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(40.39946, 16.98781, -23.4691)",
+    "rotation": "(20.2, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(40.39946, 13.04878, -23.4691)",
+    "rotation": "(0.0, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(40.39946, 14.72926, -23.4691)",
+    "rotation": "(0.0, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/underwaterlabsdwelling/underwaterlab_dwelling_600_corner_a.prefab",
+    "position": "(17.16969, 2.288818E-05, -22.43867)",
+    "rotation": "(0.0, 5.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-60.66822, -0.7430649, -21.60807)",
+    "rotation": "(327.4, 162.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(42.21838, 15.65757, -21.33003)",
+    "rotation": "(0.0, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(42.21838, 13.9771, -21.33003)",
+    "rotation": "(0.0, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(42.21838, 12.12897, -21.33003)",
+    "rotation": "(0.0, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(29.62677, 15.19957, -21.14863)",
+    "rotation": "(0.0, 310.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(29.62677, 13.9771, -21.14863)",
+    "rotation": "(357.8, 306.0, 13.3)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(29.62677, 12.12897, -21.14863)",
+    "rotation": "(0.0, 310.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(31.93303, 5.835304, -20.77751)",
+    "rotation": "(0.0, 255.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/junkpile_water/junkpile_water_a.prefab",
+    "position": "(37.10966, -100, -17.49858)",
+    "rotation": "(0.0, 146.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(28.56516, 16.99144, -20.24593)",
+    "rotation": "(0.0, 310.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-39.16892, -2.000839, -20.03006)",
+    "rotation": "(0.0, 321.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-19.22569, 2.38813, -19.86056)",
+    "rotation": "(0.0, 165.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-20.4071, -0.7616272, -19.17719)",
+    "rotation": "(0.0, 260.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(34.03589, 13.70547, -19.03402)",
+    "rotation": "(0.0, 58.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(27.89447, 14.10501, -18.93444)",
+    "rotation": "(0.0, 335.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(27.89447, 12.42454, -18.93444)",
+    "rotation": "(0.0, 321.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-34.43816, -0.4243317, -18.79252)",
+    "rotation": "(0.0, 69.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(41.71068, 5.835304, -18.19127)",
+    "rotation": "(0.0, 75.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-40.44856, -1.705269, -17.52683)",
+    "rotation": "(0.0, 332.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(27.2012, 15.65757, -17.17564)",
+    "rotation": "(0.0, 199.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(45.89816, 12.83579, -17.00273)",
+    "rotation": "(0.0, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(11.51695, 3.219719, -16.84074)",
+    "rotation": "(0.0, 150.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(27.3941, 13.9771, -16.52011)",
+    "rotation": "(0.0, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(27.3941, 12.12897, -16.52011)",
+    "rotation": "(0.0, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(45.69736, 16.52981, -16.49688)",
+    "rotation": "(0.0, 248.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-41.24441, 0.3030777, -16.4314)",
+    "rotation": "(0.0, 346.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(-1.497498, 10.17107, -16.24953)",
+    "rotation": "(21.7, 77.3, 357.5)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(45.4984, 14.65382, -16.07085)",
+    "rotation": "(0.0, 156.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-52.22286, -0.7430649, -15.7028)",
+    "rotation": "(327.4, 137.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(48.52144, -0.7852478, -15.65915)",
+    "rotation": "(0.0, 75.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-40.48065, -2.000839, -15.06141)",
+    "rotation": "(0.0, 231.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-41.59055, 1.855637, -14.57288)",
+    "rotation": "(0.0, 210.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-61.7412, -0.7430649, -14.54161)",
+    "rotation": "(340.4, 303.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-41.2765, 0.1751633, -13.96598)",
+    "rotation": "(0.0, 231.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(11.04132, 7.267708, -13.92935)",
+    "rotation": "(71.2, 327.4, 210.8)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(44.57117, 16.65837, -13.9099)",
+    "rotation": "(6.7, 156.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-18.12642, -0.09957123, -13.37216)",
+    "rotation": "(0.0, 92.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-8.874939, 9.997948, -13.22544)",
+    "rotation": "(312.2, 135.7, 0.9)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(48.28351, 6.065628, -12.65997)",
+    "rotation": "(0.0, 58.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/divesite/divesite_a.prefab",
+    "position": "(-55.12903, 2.268593, -12.30592)",
+    "rotation": "(0.0, 251.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(43.76979, 15.00765, -11.5927)",
+    "rotation": "(0.0, 41.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(42.83571, 13.32718, -11.3031)",
+    "rotation": "(0.0, 130.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(8.993546, 7.183586, -10.921)",
+    "rotation": "(292.8, 292.2, 264.2)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(8.131683, 3.219719, -10.8095)",
+    "rotation": "(0.0, 330.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(41.92188, 16.77985, -10.33416)",
+    "rotation": "(0.0, 130.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(18.51135, 8.328583, -10.24377)",
+    "rotation": "(2.0, 175.0, 318.8)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-18.94792, 6.179138, -10.12804)",
+    "rotation": "(313.4, 140.3, 230.1)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(32.8929, 13.60212, -10.05368)",
+    "rotation": "(0.0, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-28.98885, -0.7430649, -9.781319)",
+    "rotation": "(0.0, 187.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(40.62476, 15.00765, -9.549961)",
+    "rotation": "(0.0, 120.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(40.67021, 13.32718, -9.461597)",
+    "rotation": "(0.0, 130.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(33.3965, 15.28259, -9.461353)",
+    "rotation": "(0.0, 220.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-54.70706, -0.7430649, -9.447876)",
+    "rotation": "(327.4, 317.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(19.98709, 0.7232132, -8.546711)",
+    "rotation": "(0.0, 233.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-46.381, -0.7430649, -8.324303)",
+    "rotation": "(327.4, 120.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-29.79189, 2.56942, -7.950005)",
+    "rotation": "(0.0, 116.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(37.69948, 11.06396, -6.865925)",
+    "rotation": "(0.0, 58.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-24.69678, 5.965195, -6.464146)",
+    "rotation": "(353.9, 210.2, 344.5)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-19.92085, -0.7430649, -5.829216)",
+    "rotation": "(0.0, 116.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(-18.69316, -1.373383, -5.006161)",
+    "rotation": "(0.0, 248.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-20.29192, 2.53437, -4.764923)",
+    "rotation": "(0.0, 31.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-15.57013, 6.278847, -3.891376)",
+    "rotation": "(0.0, 146.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-24.23401, 2.304733, -3.683289)",
+    "rotation": "(0.0, 116.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-47.89426, -0.7430649, -3.113602)",
+    "rotation": "(327.4, 342.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(24.03894, 8.115845, -2.128674)",
+    "rotation": "(0.0, 58.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(29.3698, 0.7232132, -1.618488)",
+    "rotation": "(0.0, 53.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(-20.87479, 6.275345, -1.502373)",
+    "rotation": "(296.2, 54.3, 289.7)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(-9.190842, -1.373383, -1.341831)",
+    "rotation": "(0.0, 68.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-21.63426, -1.342773, -0.7990341)",
+    "rotation": "(0.0, 185.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-26.80869, 5.687134, -0.787262)",
+    "rotation": "(0.0, 92.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-11.54977, -2.749794, -0.07240295)",
+    "rotation": "(35.8, 183.3, 0.6)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(20.67957, 8.216179, 0.05865479)",
+    "rotation": "(312.6, 220.4, 275.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-29.95923, 2.304733, 0.2191162)",
+    "rotation": "(0.0, 296.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(-32.89598, 5.813759, 0.4665222)",
+    "rotation": "(72.9, 55.1, 287.9)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-33.35793, -0.7430649, 0.5438232)",
+    "rotation": "(0.0, 247.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(41.61388, -0.1601028, 0.6484184)",
+    "rotation": "(0.0, 32.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(41.06229, 3.618782, 3.227753)",
+    "rotation": "(287.1, 304.9, 318.9)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-17.96674, 10.87434, 4.218845)",
+    "rotation": "(326.3, 313.7, 157.2)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(23.42424, 6.695847, 4.689419)",
+    "rotation": "(0.0, 146.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(8.107117, -3.155945, 5.402897)",
+    "rotation": "(0.0, 227.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(2.9599, 4.011429, 6.425365)",
+    "rotation": "(0.0, 32.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-12.40112, 10.38458, 6.778568)",
+    "rotation": "(353.6, 289.0, 24.9)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-21.6843, 11.26842, 6.801853)",
+    "rotation": "(13.0, 129.2, 274.6)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-27.63264, 2.217781, 7.267704)",
+    "rotation": "(0.0, 239.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(7.588257, 5.137199, 7.595161)",
+    "rotation": "(6.3, 78.6, 299.4)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(27.30299, 6.999687, 8.189537)",
+    "rotation": "(355.1, 72.7, 263.7)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(34.19005, 0.03054047, 8.800102)",
+    "rotation": "(0.0, 58.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(-2.048965, -3.278114, 9.229126)",
+    "rotation": "(0.0, 134.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-32.48636, 0.2476807, 9.558245)",
+    "rotation": "(2.9, 266.4, 346.2)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-25.25211, 10.85151, 11.05457)",
+    "rotation": "(33.4, 244.7, 80.3)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-8.107651, 13.41367, 11.39898)",
+    "rotation": "(0.0, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-8.107651, 11.56554, 11.39898)",
+    "rotation": "(0.0, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-16.59592, 13.03869, 11.39898)",
+    "rotation": "(0.0, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-17.37343, 14.71916, 11.39898)",
+    "rotation": "(0.0, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-7.483276, 15.09414, 11.67672)",
+    "rotation": "(0.0, 69.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(14.9944, -3.155945, 11.80642)",
+    "rotation": "(0.0, 47.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-19.18665, 11.2465, 11.84697)",
+    "rotation": "(0.0, 0.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.592514, 13.54158, 13.34418)",
+    "rotation": "(0.0, 205.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.592514, 11.86111, 13.34418)",
+    "rotation": "(0.0, 190.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(15.21996, 4.475151, 13.57273)",
+    "rotation": "(59.8, 326.8, 216.5)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(5.911255, 3.146385, 14.14033)",
+    "rotation": "(0.0, 146.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.027924, 16.42801, 14.70475)",
+    "rotation": "(0.0, 180.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(24.97885, -1.278511, 15.15656)",
+    "rotation": "(0.0, 45.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-2.691055, 4.797974, 15.32501)",
+    "rotation": "(18.5, 100.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.027924, 11.56554, 16.09831)",
+    "rotation": "(0.0, 180.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.027924, 13.41367, 16.09831)",
+    "rotation": "(357.8, 175.6, 13.3)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.027924, 14.63614, 16.09831)",
+    "rotation": "(0.0, 180.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(28.96954, 3.248962, 16.64265)",
+    "rotation": "(0.0, 138.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-22.08516, 12.76375, 16.94028)",
+    "rotation": "(0.0, 0.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-21.98843, 14.44422, 16.96287)",
+    "rotation": "(0.0, 349.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-30.51497, 0.09740448, 17.14915)",
+    "rotation": "(0.0, 255.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-24.8231, -0.7430649, 17.24471)",
+    "rotation": "(0.0, 237.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-32.30971, -1.795074, 18.05692)",
+    "rotation": "(6.0, 279.5, 347.2)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(-10.33417, 4.581612, 18.42474)",
+    "rotation": "(0.0, 103.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-22.23123, 16.21642, 18.45902)",
+    "rotation": "(0.0, 0.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/divesite/divesite_a.prefab",
+    "position": "(-17.73582, 8.372322, 18.89414)",
+    "rotation": "(58.1, 177.7, 71.3)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-22.08516, 12.76375, 19.78296)",
+    "rotation": "(0.0, 0.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(-19.15988, 4.581612, 20.61368)",
+    "rotation": "(0.0, 283.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-22.46965, 14.44422, 20.6821)",
+    "rotation": "(0.0, 271.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(26.13129, 3.248962, 20.72512)",
+    "rotation": "(0.0, 308.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.408783, 14.11649, 21.7439)",
+    "rotation": "(0.0, 156.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.408783, 12.26836, 21.7439)",
+    "rotation": "(0.0, 180.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-21.22346, 16.09494, 22.7937)",
+    "rotation": "(6.7, 26.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(28.66318, 4.535591, 24.01826)",
+    "rotation": "(0.0, 335.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(-0.7357178, -1.702682, 24.4701)",
+    "rotation": "(0.0, 168.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.027924, 15.09414, 24.58658)",
+    "rotation": "(0.0, 158.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.027924, 11.56554, 24.58658)",
+    "rotation": "(0.0, 158.1, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/divesite/divesite_a.prefab",
+    "position": "(19.30666, 7.010864, 24.73896)",
+    "rotation": "(8.2, 340.0, 349.8)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/underwaterlabsdwelling/underwaterlab_dwelling_600_corner_a.prefab",
+    "position": "(21.42433, 0.002494812, 26.04485)",
+    "rotation": "(0.0, 63.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-20.1779, 14.09039, 24.89991)",
+    "rotation": "(0.0, 26.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-6.039459, 13.41367, 24.91391)",
+    "rotation": "(0.0, 88.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-19.98228, 15.96638, 25.32749)",
+    "rotation": "(0.0, 118.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-30.51497, -1.342773, 25.68971)",
+    "rotation": "(0.0, 288.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-11.23875, 16.42438, 25.80814)",
+    "rotation": "(20.2, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-14.04659, 15.09414, 25.80814)",
+    "rotation": "(0.0, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-11.23875, 12.48535, 25.80814)",
+    "rotation": "(0.0, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-11.23875, 14.16582, 25.80814)",
+    "rotation": "(0.0, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-14.04659, 11.56554, 25.80814)",
+    "rotation": "(0.0, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-14.04659, 13.41367, 25.80814)",
+    "rotation": "(0.0, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_quarry_small_a.prefab",
+    "position": "(-19.72702, 12.27236, 25.80814)",
+    "rotation": "(0.0, 90.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/underwaterlabsdwelling/underwaterlab_dwelling_600_corner_a.prefab",
+    "position": "(19.659, 0.002494812, 27.55323)",
+    "rotation": "(0.0, 19.9, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(-11.43813, 11.10387, 27.40466)",
+    "rotation": "(0.0, 0.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(2.416473, 5.534332, 28.78808)",
+    "rotation": "(0.0, 0.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(-19.38387, 10.96214, 29.54663)",
+    "rotation": "(339.9, 70.1, 352.6)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-15.32901, 11.74373, 29.95584)",
+    "rotation": "(346.1, 310.1, 232.9)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(38.86861, 10.99613, 29.97039)",
+    "rotation": "(350.7, 32.5, 337.1)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(14.68643, 3.248962, 30.43506)",
+    "rotation": "(0.0, 111.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(49.2164, 3.213951, 32.69523)",
+    "rotation": "(2.5, 88.3, 114.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(-2.507629, -1.702682, 33.38892)",
+    "rotation": "(0.0, 348.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(14.48767, -0.2611389, 34.3655)",
+    "rotation": "(0.0, 328.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(11.24374, 3.248962, 34.59727)",
+    "rotation": "(0.0, 291.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(43.0006, 5.625137, 35.13667)",
+    "rotation": "(0.0, 5.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(30.30081, 12.62682, 35.18581)",
+    "rotation": "(0.0, 172.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(4.204559, 4.884827, 37.15633)",
+    "rotation": "(308.1, 206.6, 66.5)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(40.78944, -0.8095703, 37.35548)",
+    "rotation": "(0.0, 96.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(24.89928, 4.584084, 38.20698)",
+    "rotation": "(0.0, 231.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(-11.05069, -1.342773, 38.48302)",
+    "rotation": "(0.0, 343.8, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(30.41898, 16.22158, 39.04869)",
+    "rotation": "(0.0, 335.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(45.53807, 6.74292, 39.6976)",
+    "rotation": "(355.1, 194.1, 23.8)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(-0.1079254, 5.011429, 39.79031)",
+    "rotation": "(6.9, 188.1, 70.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(40.07114, 11.11215, 39.8325)",
+    "rotation": "(310.1, 184.7, 35.4)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-10.13429, 2.201897, 41.52569)",
+    "rotation": "(356.8, 230.1, 131.2)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(30.31027, 12.62682, 42.11446)",
+    "rotation": "(0.0, 352.3, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(-5.414368, -3.045959, 42.78184)",
+    "rotation": "(33.9, 273.4, 242.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(11.61493, -1.984947, 42.85126)",
+    "rotation": "(0.0, 272.5, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(-3.93013, -2.226959, 43.56344)",
+    "rotation": "(335.4, 250.5, 149.3)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_b.prefab",
+    "position": "(18.10284, 10.96593, 43.62492)",
+    "rotation": "(0.0, 0.0, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_low_arc.prefab",
+    "position": "(32.02994, 4.584084, 43.84958)",
+    "rotation": "(0.0, 51.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(-5.953949, -1.964142, 45.1884)",
+    "rotation": "(349.1, 97.2, 340.3)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(22.9586, 10.86939, 49.00302)",
+    "rotation": "(0.0, 328.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_a.prefab",
+    "position": "(43.11636, 5.699677, 50.34105)",
+    "rotation": "(6.0, 98.0, 259.4)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(14.93448, -0.1647568, 53.3219)",
+    "rotation": "(0.0, 296.7, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(32.77289, -1.077217, 55.46299)",
+    "rotation": "(0.0, 26.6, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/autospawn/resource/logs_dry/dead_log_c.prefab",
+    "position": "(34.14868, 2.47599, 57.47642)",
+    "rotation": "(328.2, 290.1, 13.2)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/underwaterlabsdwelling/underwaterlab_dwelling_600_corridor_double_b.prefab",
+    "position": "(38.9528, 0.003143311, 58.92383)",
+    "rotation": "(0.0, 328.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_cliff_medium_arc_arid_small.prefab",
+    "position": "(23.11508, 2.313812, 58.09196)",
+    "rotation": "(0.0, 347.4, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/bundled/prefabs/modding/admin/admin_rock_formation_medium_a.prefab",
+    "position": "(26.77455, -0.1322861, 67.30993)",
+    "rotation": "(0.0, 328.2, 0.0)",
+    "skin": 0
+  },
+  {
+    "prefab": "assets/prefabs/misc/underwaterlabsdwelling/underwaterlab_dwelling_600_corridor_double_b.prefab",
+    "position": "(19.52771, -0.3938599, 70.19137)",
+    "rotation": "(359.4, 15.2, 2.4)",
+    "skin": 0
+  }
+]

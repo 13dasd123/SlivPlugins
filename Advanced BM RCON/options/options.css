@@ -1,0 +1,66 @@
+body{
+    background-image: radial-gradient( circle farthest-corner at 50.3% 44.5%,  rgba(116,147,179,1) 0%, rgba(62,83,104,1) 100.2% );
+    font-size: medium;
+    padding: 100px 150px;
+}
+.container{
+    background-color: rgba(62,83,104,1);
+    border-radius: 5%;
+    padding: 30px 40px;
+    color: whitesmoke;
+    border: 2px black solid;
+    text-align: center;
+}
+
+.checkboxes{
+    text-align: left;
+    font-size: larger;
+    font-weight: bold;
+    display: inline-block;
+}
+
+input{
+    background-color: whitesmoke;
+    border: 1px black solid;
+}
+
+input[type=text], input[type=password]{
+    padding: 5px;
+    width: 40%;
+}
+
+input[type=submit]{
+    border-radius: 5%;
+    border: none;
+    padding: 1.5% 7%;
+    cursor: pointer;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+input[type=checkbox]{
+    transform: scale(1.5);
+}
+
+ul{
+    list-style-type: none;
+    text-align: left;
+    display: inline-block;
+}
+
+ul li input[type=checkbox]{
+    margin-right: 10px;
+}
+
+a:link{
+    color:white;
+}
+a:visited{
+    color:white;
+}
+a:hover{
+    color:silver;
+}
+a:active{
+    color:silver;
+}

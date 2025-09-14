@@ -1,0 +1,50 @@
+{
+  "Список магазинов": [
+    {
+      "Название": "Extended Magazine +50%",
+      "SkinID": 2817854052,
+      "Множитель патронов": 1.5,
+      "Настройка появления в ящиках": [
+        {
+          "Prefab": "assets/bundled/prefabs/radtown/crate_normal.prefab",
+          "Шанс выпадения предмета [0.0-100.0]": 25.0
+        }
+      ]
+    },
+    {
+      "Название": "Extended Magazine +75%",
+      "SkinID": 2817854377,
+      "Множитель патронов": 1.75,
+      "Настройка появления в ящиках": [
+        {
+          "Prefab": "assets/bundled/prefabs/radtown/crate_elite.prefab",
+          "Шанс выпадения предмета [0.0-100.0]": 25.0
+        }
+      ]
+    },
+    {
+      "Название": "Extended Magazine +100%",
+      "SkinID": 2817854677,
+      "Множитель патронов": 2.0,
+      "Настройка появления в ящиках": [
+        {
+          "Prefab": "assets/prefabs/misc/supply drop/supply_drop.prefab",
+          "Шанс выпадения предмета [0.0-100.0]": 25.0
+        },
+        {
+          "Prefab": "assets/prefabs/deployable/chinooklockedcrate/codelockedhackablecrate_oilrig.prefab",
+          "Шанс выпадения предмета [0.0-100.0]": 25.0
+        },
+        {
+          "Prefab": "assets/prefabs/deployable/chinooklockedcrate/codelockedhackablecrate.prefab",
+          "Шанс выпадения предмета [0.0-100.0]": 25.0
+        }
+      ]
+    }
+  ],
+  "Версия конфигурации": {
+    "Major": 1,
+    "Minor": 0,
+    "Patch": 3
+  }
+}

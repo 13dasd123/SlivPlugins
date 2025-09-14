@@ -1,0 +1,6 @@
+Please make sure you use data files I included with plugin download otherwise 
+plugin wont load since data files are empty by default.
+
+
+WELCOME PANEL USERS CAN KEEP USING 
+VERSION THEY ALREADY USING, NO NEED TO UPDATE.

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Extension Options</title>
+    <link rel="stylesheet" href="options.css">
+    <script src="options.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Advanced BattleMetrics RCON Options Page</h1>
+        <h2>BattleMetrics API Token:</h2> <input type="password" id="bmapitoken">
+        <h2>Steam API Key:</h2> <input type="password" id="steamapitoken"><br />
+        
+        <p class="checkboxes">
+            <input type="checkbox" id="arkan">
+            <label for="arkan">Enable <a href="https://umod.org/plugins/arkan" target="_blank">Arkan</a> Violations</label><br />
+
+            <input type="checkbox" id="guardian">
+            <label for="guardian">Enable <a href="https://umod.org/plugins/guardian" target="_blank">Guardian</a> Violations</label><br />
+
+            <input type="checkbox" id="rustadmin">
+            <label for="rustadmin">Enable <a href="https://www.rustadmin.com/playerBans-76561198452059351" target="_blank">RustAdmin Bans</a> Link</label><br />
+
+            <input type="checkbox" id="serverarmour">
+            <label for="serverarmour">Enable <a href="https://io.serverarmour.com/home" target="_blank">ServerArmour</a> Link</label><br />
+
+            <input type="checkbox" id="rustbanned">
+            <label for="rustbanned">Enable <a href="https://rustbanned.com/" target="_blank">RustBanned</a> Link</label><br />
+
+            <input type="checkbox" id="stats">
+            <label for="stats">Enable Rust Stats</label><br />
+        </p>
+
+        <p style="padding-top: 10px;">
+            <input type="submit" id="save" value="Save">
+            <input type="submit" id="clear" value="Delete">
+        </p>
+
+        <h1>Your servers:</h1>
+        <ul id="servers">
+
+        </ul>
+
+        <p style="padding-top: 10px;">
+            <input type="submit" id="saveservers" value="Save">
+            <input type="submit" id="refresh" value="Refresh">
+        </p>
+    </div>
+</body>
+
+</html>

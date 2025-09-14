@@ -1,0 +1,23 @@
+{
+  "Settings": {
+    "Chance of making group raiders": 100,
+    "Total raiders in the group": 2,
+    "Total Explosives each raider has": 20,
+    "Target only bases of players he has seen": false,
+    "How long to forget a target he has seen": 640.0,
+    "How far the Leader will scan for a base to raid": 90.0,
+    "How mutch scale damage explosives will do": 0.02,
+    "Item shortname of Throwable item he can use": [
+      "explosive.timed",
+      "explosive.satchel"
+    ],
+    "Rocket Prefab shortnames of rockets he can use": [
+      "rocket_basic"
+    ]
+  },
+  "Version": {
+    "Major": 3,
+    "Minor": 2,
+    "Patch": 0
+  }
+}
